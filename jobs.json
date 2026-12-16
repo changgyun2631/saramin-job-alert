@@ -216,7 +216,7 @@
   "deadline": "2026-12-21",
   "deadline_ts": 1797865150,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55361209",
-  "status": "진행중",
+  "status": "마감",
   "body_words": "",
   "page_salary": "면접 후 결정"
  },
@@ -282,7 +282,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-01",
-  "deadline_ts": 1798815547,
+  "deadline_ts": 1798815552,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55468529",
   "status": "진행중",
   "body_words": "과장",
@@ -537,7 +537,7 @@
   "experience": "경력무관",
   "salary": "",
   "deadline": "2026-12-24",
-  "deadline_ts": 1798124347,
+  "deadline_ts": 1798124352,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55460322",
   "status": "진행중",
   "body_words": "더존",
@@ -571,7 +571,7 @@
   "experience": "경력무관",
   "salary": "",
   "deadline": "2027-01-01",
-  "deadline_ts": 1798815547,
+  "deadline_ts": 1798815552,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55460142",
   "status": "진행중",
   "body_words": "",
@@ -1064,7 +1064,7 @@
   "experience": "경력 1~3년",
   "salary": "면접 후 결정",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729150,
+  "deadline_ts": 1798729156,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55448284",
   "status": "진행중",
   "body_words": "급여관리 erp",
@@ -1098,7 +1098,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-25",
-  "deadline_ts": 1800889150,
+  "deadline_ts": 1800889156,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55415833",
   "status": "진행중",
   "body_words": "",
@@ -1115,7 +1115,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-25",
-  "deadline_ts": 1800889150,
+  "deadline_ts": 1800889156,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55415851",
   "status": "진행중",
   "body_words": "",
@@ -1504,7 +1504,7 @@
   "experience": "경력 3~10년",
   "salary": "4,050 만원",
   "deadline": "2026-12-18",
-  "deadline_ts": 1797605944,
+  "deadline_ts": 1797605948,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55434843",
   "status": "진행중",
   "body_words": "",
@@ -1657,7 +1657,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-27",
-  "deadline_ts": 1798383550,
+  "deadline_ts": 1798383556,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55419805",
   "status": "진행중",
   "body_words": "",
@@ -2388,7 +2388,7 @@
   "experience": "경력1년↑",
   "salary": "면접 후 결정",
   "deadline": "2026-12-25",
-  "deadline_ts": 1798210754,
+  "deadline_ts": 1798210756,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55392480",
   "status": "진행중",
   "body_words": "4대보험 이카운트",
@@ -2575,7 +2575,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-21",
-  "deadline_ts": 1797865150,
+  "deadline_ts": 1797865156,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55361692",
   "status": "진행중",
   "body_words": "원가",
@@ -2694,7 +2694,7 @@
   "experience": "경력무관",
   "salary": "",
   "deadline": "2026-12-22",
-  "deadline_ts": 1797951554,
+  "deadline_ts": 1797951556,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55375777",
   "status": "진행중",
   "body_words": "결산 부가세 더존",
@@ -2932,7 +2932,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-21",
-  "deadline_ts": 1797865147,
+  "deadline_ts": 1797865152,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55361146",
   "status": "진행중",
   "body_words": "이카운트",
@@ -3059,7 +3059,7 @@
  },
  "55345568": {
   "first_seen": "2026-11-04",
-  "reminded": false,
+  "reminded": true,
   "score": -2,
   "why": "경리-2",
   "company": "대어어망",
@@ -3068,7 +3068,7 @@
   "experience": "경력무관",
   "salary": "",
   "deadline": "2026-12-19",
-  "deadline_ts": 1797692354,
+  "deadline_ts": 1797692356,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55345568",
   "status": "진행중",
   "body_words": "",
@@ -4885,7 +4885,7 @@
   "experience": "신입·경력",
   "salary": "면접 후 결정",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729154,
+  "deadline_ts": 1798729159,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55459405",
   "status": "진행중",
   "body_words": "원가 결산 금속 차장",
@@ -5648,7 +5648,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-17",
-  "deadline_ts": 1797519554,
+  "deadline_ts": 1797519559,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55322245",
   "status": "진행중",
   "body_words": "",
@@ -6107,7 +6107,7 @@
   "experience": "경력무관",
   "salary": "2,600 만원",
   "deadline": "2027-01-01",
-  "deadline_ts": 1798815554,
+  "deadline_ts": 1798815559,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55450967",
   "status": "진행중",
   "body_words": "부가세 더존",
@@ -6124,7 +6124,7 @@
   "experience": "신입·경력",
   "salary": "면접 후 결정",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729154,
+  "deadline_ts": 1798729159,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55161158",
   "status": "진행중",
   "body_words": "제조 기계 부가세 급여관리",
@@ -6245,7 +6245,7 @@
   "deadline": "2026-12-27",
   "deadline_ts": 1798383554,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55413149",
-  "status": "진행중",
+  "status": "마감",
   "body_words": "",
   "page_salary": "3,000 만원"
  },
@@ -6311,7 +6311,7 @@
   "experience": "경력무관",
   "salary": "",
   "deadline": "2026-12-20",
-  "deadline_ts": 1797778754,
+  "deadline_ts": 1797778759,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55351324",
   "status": "진행중",
   "body_words": "차장",
@@ -6708,7 +6708,7 @@
  },
  "55345036": {
   "first_seen": "2026-11-04",
-  "reminded": false,
+  "reminded": true,
   "score": -2,
   "why": "경리-2",
   "company": "한국종합전기",
@@ -6717,7 +6717,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-19",
-  "deadline_ts": 1797692357,
+  "deadline_ts": 1797692363,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55345036",
   "status": "진행중",
   "body_words": "",
@@ -6955,7 +6955,7 @@
   "experience": "경력 5~15년",
   "salary": "면접 후 결정",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729157,
+  "deadline_ts": 1798729163,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55209499",
   "status": "진행중",
   "body_words": "원가 기계",
@@ -7142,7 +7142,7 @@
   "experience": "경력5년↑",
   "salary": "면접 후 결정",
   "deadline": "2026-12-20",
-  "deadline_ts": 1797778757,
+  "deadline_ts": 1797778763,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55362890",
   "status": "진행중",
   "body_words": "원가 제조 기계 4대보험 erp sap",
@@ -7648,7 +7648,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-02",
-  "deadline_ts": 1798901957,
+  "deadline_ts": 1798901963,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55465387",
   "status": "진행중",
   "body_words": "결산 부가세 더존 차장",
@@ -9964,7 +9964,7 @@
   "experience": "경력5년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-03",
-  "deadline_ts": 1798988347,
+  "deadline_ts": 1798988352,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55479111",
   "status": "진행중"
  },
@@ -10083,7 +10083,7 @@
   "experience": "경력무관",
   "salary": "3,500 만원",
   "deadline": "2027-01-03",
-  "deadline_ts": 1798988357,
+  "deadline_ts": 1798988363,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55479971",
   "status": "진행중"
  },
@@ -10729,7 +10729,7 @@
   "experience": "경력",
   "salary": "면접 후 결정",
   "deadline": "2027-01-04",
-  "deadline_ts": 1799074750,
+  "deadline_ts": 1799074756,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55496896",
   "status": "진행중"
  },
@@ -11273,7 +11273,7 @@
   "experience": "경력무관",
   "salary": "",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729147,
+  "deadline_ts": 1798729152,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55511779",
   "status": "진행중"
  },
@@ -11562,7 +11562,7 @@
   "experience": "경력 1~5년",
   "salary": "면접 후 결정",
   "deadline": "2027-01-05",
-  "deadline_ts": 1799161154,
+  "deadline_ts": 1799161159,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55506973",
   "status": "진행중"
  },
@@ -11681,7 +11681,7 @@
   "experience": "신입·경력",
   "salary": "면접 후 결정",
   "deadline": "2027-01-05",
-  "deadline_ts": 1799161157,
+  "deadline_ts": 1799161163,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55504529",
   "status": "진행중"
  },
@@ -11802,7 +11802,7 @@
   "deadline": "채용시",
   "deadline_ts": 0,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55509203",
-  "status": "진행중"
+  "status": "마감"
  },
  "55509202": {
   "body_words": "",
@@ -11819,7 +11819,7 @@
   "deadline": "채용시",
   "deadline_ts": 0,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55509202",
-  "status": "진행중"
+  "status": "마감"
  },
  "55509394": {
   "body_words": "결산 선박 4대보험",
@@ -11902,7 +11902,7 @@
   "experience": "경력1년↑",
   "salary": "",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729163,
+  "deadline_ts": 1798729169,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55509268",
   "status": "진행중"
  },
@@ -12395,7 +12395,7 @@
   "experience": "신입",
   "salary": "3,450 만원",
   "deadline": "2027-01-08",
-  "deadline_ts": 1799420350,
+  "deadline_ts": 1799420356,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55520111",
   "status": "진행중"
  },
@@ -12900,7 +12900,7 @@
   "score": 5,
   "why": "결산+2, ERP+1, 직급+2",
   "company": "(주)우양통상",
-  "title": "[본사 회계팀] 재무회계·관리회계 경력직 채용 (대리~과장급)",
+  "title": "[본사 회계팀] 재무·회계 경력직 채용 (대리~과장급)",
   "location": "부산 동래구",
   "experience": "경력 8~15년",
   "salary": "면접 후 결정",
@@ -13009,7 +13009,7 @@
   "deadline": "채용시",
   "deadline_ts": 0,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55541611",
-  "status": "진행중"
+  "status": "마감"
  },
  "55535271": {
   "body_words": "",
@@ -13653,7 +13653,7 @@
   "experience": "경력 10~15년",
   "salary": "면접 후 결정",
   "deadline": "2027-01-11",
-  "deadline_ts": 1799679554,
+  "deadline_ts": 1799679559,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55553911",
   "status": "진행중"
  },
@@ -13840,7 +13840,7 @@
   "experience": "신입·경력",
   "salary": "면접 후 결정",
   "deadline": "2026-12-23",
-  "deadline_ts": 1798037944,
+  "deadline_ts": 1798037948,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55556088",
   "status": "진행중"
  },
@@ -14384,7 +14384,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-12",
-  "deadline_ts": 1799765950,
+  "deadline_ts": 1799765956,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55566298",
   "status": "진행중"
  },
@@ -14452,7 +14452,7 @@
   "experience": "경력 5~10년",
   "salary": "면접 후 결정",
   "deadline": "2027-01-11",
-  "deadline_ts": 1799679550,
+  "deadline_ts": 1799679556,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55562505",
   "status": "진행중"
  },
@@ -14826,7 +14826,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729147,
+  "deadline_ts": 1798729152,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55588022",
   "status": "진행중"
  },
@@ -14860,7 +14860,7 @@
   "experience": "신입·경력",
   "salary": "면접 후 결정",
   "deadline": "2026-12-23",
-  "deadline_ts": 1798037947,
+  "deadline_ts": 1798037952,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55586696",
   "status": "진행중"
  },
@@ -15015,7 +15015,7 @@
   "deadline": "2026-12-16",
   "deadline_ts": 1797433150,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55583123",
-  "status": "진행중"
+  "status": "마감"
  },
  "55582854": {
   "body_words": "",
@@ -15066,7 +15066,7 @@
   "deadline": "2026-12-16",
   "deadline_ts": 1797433144,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55582224",
-  "status": "진행중"
+  "status": "마감"
  },
  "55581999": {
   "body_words": "원가",
@@ -15083,7 +15083,7 @@
   "deadline": "2026-12-16",
   "deadline_ts": 1797433150,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55581999",
-  "status": "진행중"
+  "status": "마감"
  },
  "55581927": {
   "body_words": "원가 제조 erp 팀장",
@@ -15134,7 +15134,7 @@
   "deadline": "2026-12-16",
   "deadline_ts": 1797433150,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55580307",
-  "status": "진행중"
+  "status": "마감"
  },
  "55580194": {
   "body_words": "원가 조선 기계",
@@ -15151,7 +15151,7 @@
   "deadline": "2026-12-16",
   "deadline_ts": 1797433150,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55580194",
-  "status": "진행중"
+  "status": "마감"
  },
  "55579819": {
   "body_words": "더존 차장",
@@ -15185,7 +15185,7 @@
   "deadline": "2026-12-16",
   "deadline_ts": 1797433150,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55579754",
-  "status": "진행중"
+  "status": "마감"
  },
  "55564478": {
   "body_words": "연결 결산 제조 부가세 팀장 상장",
@@ -15236,7 +15236,7 @@
   "deadline": "2026-12-16",
   "deadline_ts": 1797433150,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55579136",
-  "status": "진행중"
+  "status": "마감"
  },
  "55578839": {
   "body_words": "",
@@ -15253,7 +15253,7 @@
   "deadline": "2026-12-16",
   "deadline_ts": 1797433150,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55578839",
-  "status": "진행중"
+  "status": "마감"
  },
  "55566913": {
   "body_words": "결산 부가세",
@@ -15304,7 +15304,7 @@
   "deadline": "2026-12-16",
   "deadline_ts": 1797433150,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55578205",
-  "status": "진행중"
+  "status": "마감"
  },
  "55577579": {
   "body_words": "제조",
@@ -15338,7 +15338,7 @@
   "deadline": "2026-12-16",
   "deadline_ts": 1797433154,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55578871",
-  "status": "진행중"
+  "status": "마감"
  },
  "55577076": {
   "body_words": "제조 더존 이카운트 과장",
@@ -15355,7 +15355,7 @@
   "deadline": "2026-12-16",
   "deadline_ts": 1797433154,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55577076",
-  "status": "진행중"
+  "status": "마감"
  },
  "55587424": {
   "body_words": "",
@@ -15423,7 +15423,7 @@
   "deadline": "2026-12-16",
   "deadline_ts": 1797433157,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55583513",
-  "status": "진행중"
+  "status": "마감"
  },
  "55584107": {
   "body_words": "erp",
@@ -15557,7 +15557,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-16",
-  "deadline_ts": 1800111550,
+  "deadline_ts": 1800111556,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55596988",
   "status": "진행중"
  },
@@ -15576,7 +15576,7 @@
   "deadline": "2026-12-16",
   "deadline_ts": 1797433150,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55598962",
-  "status": "진행중"
+  "status": "마감"
  },
  "55600198": {
   "body_words": "결산 부가세",
@@ -15625,7 +15625,7 @@
   "experience": "경력1년↑",
   "salary": "면접 후 결정",
   "deadline": "2026-12-17",
-  "deadline_ts": 1797519550,
+  "deadline_ts": 1797519556,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55597861",
   "status": "진행중"
  },
@@ -15727,7 +15727,7 @@
   "experience": "경력2년↑",
   "salary": "2,760 만원",
   "deadline": "2026-12-17",
-  "deadline_ts": 1797519550,
+  "deadline_ts": 1797519556,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55596237",
   "status": "진행중"
  },
@@ -15744,7 +15744,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-16",
-  "deadline_ts": 1800111550,
+  "deadline_ts": 1800111556,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55595979",
   "status": "진행중"
  },
@@ -15761,7 +15761,7 @@
   "experience": "신입·경력",
   "salary": "면접 후 결정",
   "deadline": "2026-12-17",
-  "deadline_ts": 1797519550,
+  "deadline_ts": 1797519556,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55595894",
   "status": "진행중"
  },
@@ -15780,7 +15780,7 @@
   "deadline": "2026-12-17",
   "deadline_ts": 1797519550,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55595827",
-  "status": "진행중"
+  "status": "마감"
  },
  "55595687": {
   "body_words": "부가세 차장",
@@ -15846,7 +15846,7 @@
   "experience": "경력",
   "salary": "면접 후 결정",
   "deadline": "2026-12-17",
-  "deadline_ts": 1797519550,
+  "deadline_ts": 1797519556,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55593850",
   "status": "진행중"
  },
@@ -15880,7 +15880,7 @@
   "experience": "경력",
   "salary": "3,000 만원",
   "deadline": "2026-12-17",
-  "deadline_ts": 1797519554,
+  "deadline_ts": 1797519559,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55599876",
   "status": "진행중"
  },
@@ -15948,7 +15948,7 @@
   "experience": "경력무관",
   "salary": "2,800 만원",
   "deadline": "2026-12-17",
-  "deadline_ts": 1797519557,
+  "deadline_ts": 1797519563,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55595482",
   "status": "진행중"
  },
@@ -15999,7 +15999,7 @@
   "experience": "경력3년↑",
   "salary": "면접 후 결정",
   "deadline": "2026-12-17",
-  "deadline_ts": 1797519557,
+  "deadline_ts": 1797519563,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55592668",
   "status": "진행중"
  },
@@ -16018,7 +16018,7 @@
   "deadline": "채용시",
   "deadline_ts": 0,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55600637",
-  "status": "진행중"
+  "status": "마감"
  },
  "55600607": {
   "body_words": "",
@@ -16135,7 +16135,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-18",
-  "deadline_ts": 1797605950,
+  "deadline_ts": 1797605956,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55611490",
   "status": "진행중"
  },
@@ -16152,7 +16152,7 @@
   "experience": "경력2년↑",
   "salary": "면접 후 결정",
   "deadline": "2026-12-18",
-  "deadline_ts": 1797605950,
+  "deadline_ts": 1797605956,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55609437",
   "status": "진행중"
  },
@@ -16203,7 +16203,7 @@
   "experience": "경력5년↑",
   "salary": "면접 후 결정",
   "deadline": "2026-12-18",
-  "deadline_ts": 1797605950,
+  "deadline_ts": 1797605956,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55607980",
   "status": "진행중"
  },
@@ -16237,7 +16237,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-18",
-  "deadline_ts": 1797605950,
+  "deadline_ts": 1797605956,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55606540",
   "status": "진행중"
  },
@@ -16322,7 +16322,7 @@
   "experience": "경력1년↑",
   "salary": "면접 후 결정",
   "deadline": "2026-12-18",
-  "deadline_ts": 1797605950,
+  "deadline_ts": 1797605956,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55604717",
   "status": "진행중"
  },
@@ -16356,7 +16356,7 @@
   "experience": "신입",
   "salary": "면접 후 결정",
   "deadline": "2026-12-18",
-  "deadline_ts": 1797605950,
+  "deadline_ts": 1797605956,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55604626",
   "status": "진행중"
  },
@@ -16407,7 +16407,7 @@
   "experience": "경력",
   "salary": "면접 후 결정",
   "deadline": "2026-12-18",
-  "deadline_ts": 1797605954,
+  "deadline_ts": 1797605959,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55609292",
   "status": "진행중"
  },
@@ -16458,7 +16458,7 @@
   "experience": "신입·경력",
   "salary": "면접 후 결정",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729157,
+  "deadline_ts": 1798729159,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55611035",
   "status": "진행중"
  },
@@ -16492,7 +16492,7 @@
   "experience": "신입·경력",
   "salary": "면접 후 결정",
   "deadline": "2026-12-17",
-  "deadline_ts": 1797519557,
+  "deadline_ts": 1797519563,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55606158",
   "status": "진행중"
  },
@@ -16526,7 +16526,7 @@
   "experience": "경력5년↑",
   "salary": "면접 후 결정",
   "deadline": "2026-12-18",
-  "deadline_ts": 1797605957,
+  "deadline_ts": 1797605963,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55591271",
   "status": "진행중"
  },
@@ -16679,7 +16679,7 @@
   "experience": "경력5년↑",
   "salary": "3,600 만원",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729160,
+  "deadline_ts": 1798729166,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55612466",
   "status": "진행중"
  },
@@ -16764,7 +16764,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-18",
-  "deadline_ts": 1797605950,
+  "deadline_ts": 1797605956,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55618770",
   "status": "진행중"
  },
@@ -16806,7 +16806,7 @@
   "body_words": "",
   "page_salary": "면접 후 결정",
   "first_seen": "2026-11-20",
-  "reminded": false,
+  "reminded": true,
   "score": -2,
   "why": "경리-2",
   "company": "(주)리안컴퍼니",
@@ -16815,7 +16815,7 @@
   "experience": "경력4년↑",
   "salary": "면접 후 결정",
   "deadline": "2026-12-19",
-  "deadline_ts": 1797692350,
+  "deadline_ts": 1797692356,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55619123",
   "status": "진행중"
  },
@@ -16857,7 +16857,7 @@
   "body_words": "결산 erp ecount 차장",
   "page_salary": "면접 후 결정",
   "first_seen": "2026-11-20",
-  "reminded": false,
+  "reminded": true,
   "score": 3,
   "why": "결산+2, ERP+1, 직급+2, 경리-2",
   "company": "(주)코노텍",
@@ -16866,7 +16866,7 @@
   "experience": "경력",
   "salary": "면접 후 결정",
   "deadline": "2026-12-19",
-  "deadline_ts": 1797692350,
+  "deadline_ts": 1797692356,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55615916",
   "status": "진행중"
  },
@@ -16970,7 +16970,7 @@
   "deadline": "2026-12-19",
   "deadline_ts": 1797692354,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55615855",
-  "status": "진행중"
+  "status": "마감"
  },
  "55508614": {
   "body_words": "원가",
@@ -16985,7 +16985,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729154,
+  "deadline_ts": 1798729159,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55508614",
   "status": "진행중"
  },
@@ -17002,7 +17002,7 @@
   "experience": "경력 3~10년",
   "salary": "면접 후 결정",
   "deadline": "2027-01-18",
-  "deadline_ts": 1800284357,
+  "deadline_ts": 1800284363,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55620890",
   "status": "진행중"
  },
@@ -17010,7 +17010,7 @@
   "body_words": "",
   "page_salary": "",
   "first_seen": "2026-11-20",
-  "reminded": false,
+  "reminded": true,
   "score": -2,
   "why": "경리-2",
   "company": "(주)금양유통",
@@ -17019,7 +17019,7 @@
   "experience": "경력무관",
   "salary": "",
   "deadline": "2026-12-19",
-  "deadline_ts": 1797692357,
+  "deadline_ts": 1797692363,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55619120",
   "status": "진행중"
  },
@@ -17027,7 +17027,7 @@
   "body_words": "제조 더존",
   "page_salary": "3,200 만원",
   "first_seen": "2026-11-20",
-  "reminded": false,
+  "reminded": true,
   "score": 0,
   "why": "제조업+2, 부가세·급여+1, ERP+1, 경리-2, 저연차-2",
   "company": "주식회사 젠탑(GENTOP)",
@@ -17036,7 +17036,7 @@
   "experience": "경력1년↑",
   "salary": "3,200 만원",
   "deadline": "2026-12-19",
-  "deadline_ts": 1797692357,
+  "deadline_ts": 1797692363,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55616700",
   "status": "진행중"
  },
@@ -17189,7 +17189,7 @@
   "experience": "경력2년↑",
   "salary": "2,588만원 (면접 후 협의)",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729163,
+  "deadline_ts": 1798729169,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55623238",
   "status": "진행중"
  },
@@ -17257,7 +17257,7 @@
   "experience": "경력무관",
   "salary": "",
   "deadline": "2026-12-22",
-  "deadline_ts": 1797951550,
+  "deadline_ts": 1797951556,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55639224",
   "status": "진행중"
  },
@@ -17274,7 +17274,7 @@
   "experience": "경력3년↑",
   "salary": "3,200 만원",
   "deadline": "2026-12-20",
-  "deadline_ts": 1797778750,
+  "deadline_ts": 1797778756,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55595031",
   "status": "진행중"
  },
@@ -17291,7 +17291,7 @@
   "experience": "경력1년↑",
   "salary": "3,200 만원",
   "deadline": "2026-12-20",
-  "deadline_ts": 1797778750,
+  "deadline_ts": 1797778756,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55632617",
   "status": "진행중"
  },
@@ -17342,7 +17342,7 @@
   "experience": "경력무관",
   "salary": "",
   "deadline": "2026-12-20",
-  "deadline_ts": 1797778750,
+  "deadline_ts": 1797778756,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55631348",
   "status": "진행중"
  },
@@ -17359,7 +17359,7 @@
   "experience": "경력 5~20년",
   "salary": "면접 후 결정",
   "deadline": "2026-12-20",
-  "deadline_ts": 1797778750,
+  "deadline_ts": 1797778756,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55630807",
   "status": "진행중"
  },
@@ -17376,7 +17376,7 @@
   "experience": "신입·경력",
   "salary": "3,600 만원",
   "deadline": "2026-12-20",
-  "deadline_ts": 1797778750,
+  "deadline_ts": 1797778756,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55630427",
   "status": "진행중"
  },
@@ -17410,7 +17410,7 @@
   "experience": "경력3년↑",
   "salary": "면접 후 결정",
   "deadline": "2026-12-20",
-  "deadline_ts": 1797778750,
+  "deadline_ts": 1797778756,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55629477",
   "status": "진행중"
  },
@@ -17495,7 +17495,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-20",
-  "deadline_ts": 1797778750,
+  "deadline_ts": 1797778756,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55625535",
   "status": "진행중"
  },
@@ -17512,7 +17512,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-21",
-  "deadline_ts": 1797865154,
+  "deadline_ts": 1797865159,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55636820",
   "status": "진행중"
  },
@@ -17546,7 +17546,7 @@
   "experience": "경력무관",
   "salary": "2,589 만원",
   "deadline": "2026-12-20",
-  "deadline_ts": 1797778754,
+  "deadline_ts": 1797778759,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55629675",
   "status": "진행중"
  },
@@ -17599,7 +17599,7 @@
   "deadline": "2026-12-16",
   "deadline_ts": 1797433154,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55587362",
-  "status": "진행중"
+  "status": "마감"
  },
  "55629223": {
   "body_words": "",
@@ -17648,7 +17648,7 @@
   "experience": "경력 3~20년",
   "salary": "면접 후 결정",
   "deadline": "2027-01-19",
-  "deadline_ts": 1800370757,
+  "deadline_ts": 1800370763,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55631934",
   "status": "진행중"
  },
@@ -17784,7 +17784,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-17",
-  "deadline_ts": 1797519550,
+  "deadline_ts": 1797519556,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55655483",
   "status": "진행중"
  },
@@ -17818,7 +17818,7 @@
   "experience": "경력2년↑",
   "salary": "면접 후 결정",
   "deadline": "2026-12-24",
-  "deadline_ts": 1798124350,
+  "deadline_ts": 1798124356,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55655230",
   "status": "진행중"
  },
@@ -17869,7 +17869,7 @@
   "experience": "경력무관",
   "salary": "3,000 만원",
   "deadline": "2026-12-24",
-  "deadline_ts": 1798124350,
+  "deadline_ts": 1798124356,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55654031",
   "status": "진행중"
  },
@@ -17903,7 +17903,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-24",
-  "deadline_ts": 1798124350,
+  "deadline_ts": 1798124356,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55653684",
   "status": "진행중"
  },
@@ -17920,7 +17920,7 @@
   "experience": "신입·경력",
   "salary": "면접 후 결정",
   "deadline": "2027-01-21",
-  "deadline_ts": 1800543550,
+  "deadline_ts": 1800543548,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55622169",
   "status": "진행중"
  },
@@ -17937,7 +17937,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-24",
-  "deadline_ts": 1798124350,
+  "deadline_ts": 1798124356,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55653152",
   "status": "진행중"
  },
@@ -17971,7 +17971,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-23",
-  "deadline_ts": 1798037950,
+  "deadline_ts": 1798037956,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55649167",
   "status": "진행중"
  },
@@ -18005,7 +18005,7 @@
   "experience": "경력무관",
   "salary": "",
   "deadline": "2026-12-23",
-  "deadline_ts": 1798037950,
+  "deadline_ts": 1798037956,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55648028",
   "status": "진행중"
  },
@@ -18022,7 +18022,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-22",
-  "deadline_ts": 1800629950,
+  "deadline_ts": 1800629956,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55646126",
   "status": "진행중"
  },
@@ -18056,7 +18056,7 @@
   "experience": "경력1년↑",
   "salary": "",
   "deadline": "2026-12-23",
-  "deadline_ts": 1798037950,
+  "deadline_ts": 1798037956,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55644520",
   "status": "진행중"
  },
@@ -18141,7 +18141,7 @@
   "experience": "경력3년↑",
   "salary": "",
   "deadline": "2026-12-23",
-  "deadline_ts": 1798037950,
+  "deadline_ts": 1798037956,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55639989",
   "status": "진행중"
  },
@@ -18158,7 +18158,7 @@
   "experience": "경력5년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-22",
-  "deadline_ts": 1800629954,
+  "deadline_ts": 1800629959,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55641267",
   "status": "진행중"
  },
@@ -18211,7 +18211,7 @@
   "deadline": "2026-12-23",
   "deadline_ts": 1798037954,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55641232",
-  "status": "진행중"
+  "status": "마감"
  },
  "55640380": {
   "body_words": "결산 4대보험",
@@ -18277,7 +18277,7 @@
   "experience": "경력무관",
   "salary": "",
   "deadline": "2026-12-23",
-  "deadline_ts": 1798037954,
+  "deadline_ts": 1798037959,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55649378",
   "status": "진행중"
  },
@@ -18294,7 +18294,7 @@
   "experience": "경력10년↑",
   "salary": "5,500 만원",
   "deadline": "2026-12-23",
-  "deadline_ts": 1798037957,
+  "deadline_ts": 1798037963,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55647829",
   "status": "진행중"
  },
@@ -18311,7 +18311,7 @@
   "experience": "경력15년↑",
   "salary": "7,000 만원",
   "deadline": "2026-12-23",
-  "deadline_ts": 1798037957,
+  "deadline_ts": 1798037963,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55647822",
   "status": "진행중"
  },
@@ -18362,7 +18362,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-23",
-  "deadline_ts": 1798037957,
+  "deadline_ts": 1798037963,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55647496",
   "status": "진행중"
  },
@@ -18532,7 +18532,7 @@
   "experience": "경력무관",
   "salary": "2,800 만원",
   "deadline": "2026-12-24",
-  "deadline_ts": 1798124350,
+  "deadline_ts": 1798124356,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55661029",
   "status": "진행중"
  },
@@ -18583,7 +18583,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-24",
-  "deadline_ts": 1798124350,
+  "deadline_ts": 1798124356,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55660508",
   "status": "진행중"
  },
@@ -18651,7 +18651,7 @@
   "experience": "경력5년↑",
   "salary": "4,500 만원",
   "deadline": "2026-12-24",
-  "deadline_ts": 1798124344,
+  "deadline_ts": 1798124348,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55659524",
   "status": "진행중"
  },
@@ -18685,7 +18685,7 @@
   "experience": "경력무관",
   "salary": "",
   "deadline": "2026-12-24",
-  "deadline_ts": 1798124350,
+  "deadline_ts": 1798124356,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55658629",
   "status": "진행중"
  },
@@ -18702,7 +18702,7 @@
   "experience": "경력1년↑",
   "salary": "면접 후 결정",
   "deadline": "2026-12-24",
-  "deadline_ts": 1798124350,
+  "deadline_ts": 1798124356,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55658469",
   "status": "진행중"
  },
@@ -18719,7 +18719,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-24",
-  "deadline_ts": 1798124350,
+  "deadline_ts": 1798124356,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55658344",
   "status": "진행중"
  },
@@ -18770,7 +18770,7 @@
   "experience": "경력무관",
   "salary": "",
   "deadline": "2026-12-24",
-  "deadline_ts": 1798124350,
+  "deadline_ts": 1798124356,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55657457",
   "status": "진행중"
  },
@@ -18787,7 +18787,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-24",
-  "deadline_ts": 1798124350,
+  "deadline_ts": 1798124356,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55657449",
   "status": "진행중"
  },
@@ -18821,7 +18821,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-24",
-  "deadline_ts": 1798124350,
+  "deadline_ts": 1798124356,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55657282",
   "status": "진행중"
  },
@@ -18838,7 +18838,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-24",
-  "deadline_ts": 1798124350,
+  "deadline_ts": 1798124356,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55656602",
   "status": "진행중"
  },
@@ -18889,7 +18889,7 @@
   "experience": "경력무관",
   "salary": "",
   "deadline": "2026-12-24",
-  "deadline_ts": 1798124354,
+  "deadline_ts": 1798124359,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55660395",
   "status": "진행중"
  },
@@ -18906,7 +18906,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-24",
-  "deadline_ts": 1798124357,
+  "deadline_ts": 1798124363,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55657450",
   "status": "진행중"
  },
@@ -18965,7 +18965,7 @@
   "body_words": "4대보험",
   "page_salary": "2,800 만원",
   "first_seen": "2026-11-25",
-  "reminded": false,
+  "reminded": true,
   "score": 1,
   "why": "조선·기계+2, 부가세·급여+1, 경리-2",
   "company": "가보스",
@@ -18974,7 +18974,7 @@
   "experience": "경력3년↑",
   "salary": "2,800 만원",
   "deadline": "2026-12-19",
-  "deadline_ts": 1797692360,
+  "deadline_ts": 1797692366,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55662002",
   "status": "진행중"
  },
@@ -19008,7 +19008,7 @@
   "experience": "경력1년↑",
   "salary": "3,130 만원",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729160,
+  "deadline_ts": 1798729166,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55661989",
   "status": "진행중"
  },
@@ -19212,7 +19212,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-25",
-  "deadline_ts": 1798210754,
+  "deadline_ts": 1798210759,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55669661",
   "status": "진행중"
  },
@@ -19246,7 +19246,7 @@
   "experience": "경력 5~5년",
   "salary": "",
   "deadline": "2026-12-25",
-  "deadline_ts": 1798210754,
+  "deadline_ts": 1798210759,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55667200",
   "status": "진행중"
  },
@@ -19263,7 +19263,7 @@
   "experience": "신입·경력",
   "salary": "",
   "deadline": "2026-12-25",
-  "deadline_ts": 1798210754,
+  "deadline_ts": 1798210759,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55666979",
   "status": "진행중"
  },
@@ -19280,7 +19280,7 @@
   "experience": "경력3년↑",
   "salary": "",
   "deadline": "2026-12-25",
-  "deadline_ts": 1798210754,
+  "deadline_ts": 1798210759,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55671670",
   "status": "진행중"
  },
@@ -19297,7 +19297,7 @@
   "experience": "경력 5~15년",
   "salary": "면접 후 결정",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729157,
+  "deadline_ts": 1798729163,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55668457",
   "status": "진행중"
  },
@@ -19348,7 +19348,7 @@
   "experience": "경력2년↑",
   "salary": "",
   "deadline": "2026-12-25",
-  "deadline_ts": 1798210760,
+  "deadline_ts": 1798210766,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55666146",
   "status": "진행중"
  },
@@ -19433,7 +19433,7 @@
   "experience": "경력20년↑",
   "salary": "면접 후 결정",
   "deadline": "2026-12-26",
-  "deadline_ts": 1798297150,
+  "deadline_ts": 1798297156,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55681670",
   "status": "진행중"
  },
@@ -19450,7 +19450,7 @@
   "experience": "경력무관",
   "salary": "",
   "deadline": "2026-12-26",
-  "deadline_ts": 1798297150,
+  "deadline_ts": 1798297156,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55681312",
   "status": "진행중"
  },
@@ -19552,7 +19552,7 @@
   "experience": "경력",
   "salary": "면접 후 결정",
   "deadline": "2026-12-26",
-  "deadline_ts": 1798297150,
+  "deadline_ts": 1798297156,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55670956",
   "status": "진행중"
  },
@@ -19569,7 +19569,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-26",
-  "deadline_ts": 1798297147,
+  "deadline_ts": 1798297152,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55678552",
   "status": "진행중"
  },
@@ -19620,7 +19620,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-26",
-  "deadline_ts": 1798297150,
+  "deadline_ts": 1798297156,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55677880",
   "status": "진행중"
  },
@@ -19773,7 +19773,7 @@
   "experience": "경력1년↑",
   "salary": "3,000 만원",
   "deadline": "2026-12-26",
-  "deadline_ts": 1798297154,
+  "deadline_ts": 1798297159,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55680020",
   "status": "진행중"
  },
@@ -19860,7 +19860,7 @@
   "deadline": "2026-12-16",
   "deadline_ts": 1797433157,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55670071",
-  "status": "진행중"
+  "status": "마감"
  },
  "55676180": {
   "body_words": "기계",
@@ -20079,7 +20079,7 @@
   "experience": "신입·경력",
   "salary": "",
   "deadline": "2026-12-28",
-  "deadline_ts": 1798469950,
+  "deadline_ts": 1798469956,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55697510",
   "status": "진행중"
  },
@@ -20096,7 +20096,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-26",
-  "deadline_ts": 1800975550,
+  "deadline_ts": 1800975556,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55693454",
   "status": "진행중"
  },
@@ -20130,7 +20130,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-27",
-  "deadline_ts": 1798383550,
+  "deadline_ts": 1798383556,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55692600",
   "status": "진행중"
  },
@@ -20147,7 +20147,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-27",
-  "deadline_ts": 1798383550,
+  "deadline_ts": 1798383556,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55692284",
   "status": "진행중"
  },
@@ -20181,7 +20181,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-27",
-  "deadline_ts": 1798383550,
+  "deadline_ts": 1798383556,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55691204",
   "status": "진행중"
  },
@@ -20198,7 +20198,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-27",
-  "deadline_ts": 1798383550,
+  "deadline_ts": 1798383556,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55690806",
   "status": "진행중"
  },
@@ -20234,7 +20234,7 @@
   "deadline": "2026-12-16",
   "deadline_ts": 1797433144,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55690107",
-  "status": "진행중"
+  "status": "마감"
  },
  "55688410": {
   "body_words": "결산",
@@ -20266,7 +20266,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-26",
-  "deadline_ts": 1800975550,
+  "deadline_ts": 1800975556,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55687791",
   "status": "진행중"
  },
@@ -20300,7 +20300,7 @@
   "experience": "경력5년↑",
   "salary": "면접 후 결정",
   "deadline": "2026-12-27",
-  "deadline_ts": 1798383550,
+  "deadline_ts": 1798383556,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55687289",
   "status": "진행중"
  },
@@ -20334,7 +20334,7 @@
   "experience": "신입·경력",
   "salary": "면접 후 결정",
   "deadline": "2026-12-27",
-  "deadline_ts": 1798383554,
+  "deadline_ts": 1798383559,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55687114",
   "status": "진행중"
  },
@@ -20368,7 +20368,7 @@
   "experience": "경력3년↑",
   "salary": "면접 후 결정",
   "deadline": "2026-12-27",
-  "deadline_ts": 1798383554,
+  "deadline_ts": 1798383559,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55692447",
   "status": "진행중"
  },
@@ -20385,7 +20385,7 @@
   "experience": "경력3년↑",
   "salary": "4,000 만원",
   "deadline": "2026-12-27",
-  "deadline_ts": 1798383554,
+  "deadline_ts": 1798383559,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55686244",
   "status": "진행중"
  },
@@ -20402,7 +20402,7 @@
   "experience": "경력무관",
   "salary": "3,000 만원",
   "deadline": "2026-12-28",
-  "deadline_ts": 1798469957,
+  "deadline_ts": 1798469959,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55696781",
   "status": "진행중"
  },
@@ -20419,7 +20419,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-27",
-  "deadline_ts": 1798383557,
+  "deadline_ts": 1798383563,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55693541",
   "status": "진행중"
  },
@@ -20436,7 +20436,7 @@
   "experience": "경력2년↑",
   "salary": "면접 후 결정",
   "deadline": "2026-12-27",
-  "deadline_ts": 1798383557,
+  "deadline_ts": 1798383563,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55688106",
   "status": "진행중"
  },
@@ -20453,7 +20453,7 @@
   "experience": "경력 3~8년",
   "salary": "면접 후 결정",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729157,
+  "deadline_ts": 1798729163,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55686780",
   "status": "진행중"
  },
@@ -20504,7 +20504,7 @@
   "experience": "경력3년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-03",
-  "deadline_ts": 1798988357,
+  "deadline_ts": 1798988363,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55692225",
   "status": "진행중"
  },
@@ -20538,7 +20538,7 @@
   "experience": "경력5년↑",
   "salary": "3,500 만원",
   "deadline": "2026-12-29",
-  "deadline_ts": 1798556357,
+  "deadline_ts": 1798556363,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55699446",
   "status": "진행중"
  },
@@ -20589,7 +20589,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-27",
-  "deadline_ts": 1798383560,
+  "deadline_ts": 1798383566,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55690791",
   "status": "진행중"
  },
@@ -20725,7 +20725,7 @@
   "experience": "경력1년↑",
   "salary": "",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729147,
+  "deadline_ts": 1798729152,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55718681",
   "status": "진행중"
  },
@@ -20742,7 +20742,7 @@
   "experience": "신입·경력",
   "salary": "면접 후 결정",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729147,
+  "deadline_ts": 1798729152,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55718400",
   "status": "진행중"
  },
@@ -20793,7 +20793,7 @@
   "experience": "경력2년↑",
   "salary": "3,000 만원",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729147,
+  "deadline_ts": 1798729152,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55717433",
   "status": "진행중"
  },
@@ -20810,7 +20810,7 @@
   "experience": "경력1년↑",
   "salary": "면접 후 결정",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729147,
+  "deadline_ts": 1798729152,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55715883",
   "status": "진행중"
  },
@@ -20827,7 +20827,7 @@
   "experience": "경력 3~5년",
   "salary": "면접 후 결정",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729147,
+  "deadline_ts": 1798729156,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55715115",
   "status": "진행중"
  },
@@ -20844,7 +20844,7 @@
   "experience": "경력 2~20년",
   "salary": "면접 후 결정",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729147,
+  "deadline_ts": 1798729156,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55714555",
   "status": "진행중"
  },
@@ -20861,7 +20861,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729147,
+  "deadline_ts": 1798729156,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713876",
   "status": "진행중"
  },
@@ -20912,7 +20912,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729147,
+  "deadline_ts": 1798729156,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713481",
   "status": "진행중"
  },
@@ -20929,7 +20929,7 @@
   "experience": "경력무관",
   "salary": "2,850 만원",
   "deadline": "2026-12-30",
-  "deadline_ts": 1798642747,
+  "deadline_ts": 1798642756,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55693721",
   "status": "진행중"
  },
@@ -21031,7 +21031,7 @@
   "experience": "신입·경력",
   "salary": "면접 후 결정",
   "deadline": "2026-12-30",
-  "deadline_ts": 1798642750,
+  "deadline_ts": 1798642756,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55706152",
   "status": "진행중"
  },
@@ -21048,7 +21048,7 @@
   "experience": "신입·경력",
   "salary": "면접 후 결정",
   "deadline": "2026-12-30",
-  "deadline_ts": 1798642750,
+  "deadline_ts": 1798642756,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55705817",
   "status": "진행중"
  },
@@ -21065,7 +21065,7 @@
   "experience": "경력5년↑",
   "salary": "면접 후 결정",
   "deadline": "2026-12-30",
-  "deadline_ts": 1798642750,
+  "deadline_ts": 1798642756,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55704185",
   "status": "진행중"
  },
@@ -21201,7 +21201,7 @@
   "experience": "경력7년↑",
   "salary": "면접 후 결정",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729154,
+  "deadline_ts": 1798729159,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55717552",
   "status": "진행중"
  },
@@ -21218,7 +21218,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729154,
+  "deadline_ts": 1798729159,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713628",
   "status": "진행중"
  },
@@ -21320,7 +21320,7 @@
   "experience": "경력1년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-29",
-  "deadline_ts": 1801234754,
+  "deadline_ts": 1801234759,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55706131",
   "status": "진행중"
  },
@@ -21337,7 +21337,7 @@
   "experience": "경력3년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-29",
-  "deadline_ts": 1801234757,
+  "deadline_ts": 1801234763,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55705728",
   "status": "진행중"
  },
@@ -21371,7 +21371,7 @@
   "experience": "경력무관",
   "salary": "",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729157,
+  "deadline_ts": 1798729163,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55715371",
   "status": "진행중"
  },
@@ -21405,7 +21405,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-30",
-  "deadline_ts": 1798642757,
+  "deadline_ts": 1798642763,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55707884",
   "status": "진행중"
  },
@@ -21458,7 +21458,7 @@
   "deadline": "2026-12-16",
   "deadline_ts": 1797433157,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55687071",
-  "status": "진행중"
+  "status": "마감"
  },
  "55709042": {
   "body_words": "제조 sap 팀장 상장",
@@ -21490,7 +21490,7 @@
   "experience": "신입·경력",
   "salary": "면접 후 결정",
   "deadline": "2027-01-29",
-  "deadline_ts": 1801234757,
+  "deadline_ts": 1801234763,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55709082",
   "status": "진행중"
  },
@@ -21515,7 +21515,7 @@
   "body_words": "",
   "page_salary": "2,700 만원",
   "first_seen": "2026-12-01",
-  "reminded": false,
+  "reminded": true,
   "score": -2,
   "why": "저연차-2",
   "company": "엔바이오랩",
@@ -21524,7 +21524,7 @@
   "experience": "경력1년↑",
   "salary": "2,700 만원",
   "deadline": "2026-12-19",
-  "deadline_ts": 1797692357,
+  "deadline_ts": 1797692363,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55711028",
   "status": "진행중"
  },
@@ -21541,7 +21541,7 @@
   "experience": "신입",
   "salary": "2,650 만원",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729160,
+  "deadline_ts": 1798729166,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55710978",
   "status": "진행중"
  },
@@ -21660,7 +21660,7 @@
   "experience": "경력1년↑",
   "salary": "3,600 만원",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729160,
+  "deadline_ts": 1798729166,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55711210",
   "status": "진행중"
  },
@@ -21677,7 +21677,7 @@
   "experience": "경력7년↑",
   "salary": "3,400 만원",
   "deadline": "2027-01-29",
-  "deadline_ts": 1801234763,
+  "deadline_ts": 1801234769,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55711140",
   "status": "진행중"
  },
@@ -21762,7 +21762,7 @@
   "experience": "경력무관",
   "salary": "3,200 만원",
   "deadline": "2027-01-01",
-  "deadline_ts": 1798815547,
+  "deadline_ts": 1798815552,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55735278",
   "status": "진행중"
  },
@@ -21779,7 +21779,7 @@
   "experience": "경력무관",
   "salary": "",
   "deadline": "2027-01-01",
-  "deadline_ts": 1798815547,
+  "deadline_ts": 1798815552,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55735197",
   "status": "진행중"
  },
@@ -21796,7 +21796,7 @@
   "experience": "신입",
   "salary": "면접 후 결정",
   "deadline": "2027-01-01",
-  "deadline_ts": 1798815547,
+  "deadline_ts": 1798815552,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55735139",
   "status": "진행중"
  },
@@ -21813,7 +21813,7 @@
   "experience": "경력2년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-31",
-  "deadline_ts": 1801407547,
+  "deadline_ts": 1801407552,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55734761",
   "status": "진행중"
  },
@@ -21847,7 +21847,7 @@
   "experience": "경력1년↑",
   "salary": "",
   "deadline": "2027-01-01",
-  "deadline_ts": 1798815547,
+  "deadline_ts": 1798815552,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55733969",
   "status": "진행중"
  },
@@ -21864,7 +21864,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-01",
-  "deadline_ts": 1798815547,
+  "deadline_ts": 1798815552,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55733769",
   "status": "진행중"
  },
@@ -21881,7 +21881,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-01",
-  "deadline_ts": 1798815544,
+  "deadline_ts": 1798815548,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55733191",
   "status": "진행중"
  },
@@ -21915,7 +21915,7 @@
   "experience": "경력2년↑",
   "salary": "4,000 만원",
   "deadline": "2026-12-25",
-  "deadline_ts": 1798210747,
+  "deadline_ts": 1798210752,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55731460",
   "status": "진행중"
  },
@@ -21932,7 +21932,7 @@
   "experience": "경력무관",
   "salary": "",
   "deadline": "2027-01-01",
-  "deadline_ts": 1798815547,
+  "deadline_ts": 1798815552,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55731339",
   "status": "진행중"
  },
@@ -21983,7 +21983,7 @@
   "experience": "경력무관",
   "salary": "3,200 만원",
   "deadline": "2027-01-31",
-  "deadline_ts": 1801407547,
+  "deadline_ts": 1801407552,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55728423",
   "status": "진행중"
  },
@@ -22000,7 +22000,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729147,
+  "deadline_ts": 1798729152,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55719178",
   "status": "진행중"
  },
@@ -22036,7 +22036,7 @@
   "deadline": "2027-01-31",
   "deadline_ts": 1801407544,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55727196",
-  "status": "진행중"
+  "status": "마감"
  },
  "55722652": {
   "body_words": "차장",
@@ -22051,7 +22051,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729147,
+  "deadline_ts": 1798729152,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55722652",
   "status": "진행중"
  },
@@ -22068,7 +22068,7 @@
   "experience": "경력1년↑",
   "salary": "면접 후 결정",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729147,
+  "deadline_ts": 1798729152,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55721855",
   "status": "진행중"
  },
@@ -22085,7 +22085,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729147,
+  "deadline_ts": 1798729152,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55721625",
   "status": "진행중"
  },
@@ -22102,7 +22102,7 @@
   "experience": "경력1년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-30",
-  "deadline_ts": 1801321147,
+  "deadline_ts": 1801321152,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55720363",
   "status": "진행중"
  },
@@ -22119,7 +22119,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729147,
+  "deadline_ts": 1798729152,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55720276",
   "status": "진행중"
  },
@@ -22238,7 +22238,7 @@
   "experience": "경력1년↑",
   "salary": "면접 후 결정",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729154,
+  "deadline_ts": 1798729159,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55721591",
   "status": "진행중"
  },
@@ -22255,7 +22255,7 @@
   "experience": "경력무관",
   "salary": "",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729154,
+  "deadline_ts": 1798729159,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55721216",
   "status": "진행중"
  },
@@ -22272,7 +22272,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729154,
+  "deadline_ts": 1798729159,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55720430",
   "status": "진행중"
  },
@@ -22289,7 +22289,7 @@
   "experience": "경력 3~5년",
   "salary": "면접 후 결정",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729154,
+  "deadline_ts": 1798729159,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55728213",
   "status": "진행중"
  },
@@ -22306,7 +22306,7 @@
   "experience": "경력무관",
   "salary": "3,000 만원",
   "deadline": "2027-01-01",
-  "deadline_ts": 1798815554,
+  "deadline_ts": 1798815559,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55727266",
   "status": "진행중"
  },
@@ -22340,7 +22340,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-01",
-  "deadline_ts": 1798815557,
+  "deadline_ts": 1798815559,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55731443",
   "status": "진행중"
  },
@@ -22357,7 +22357,7 @@
   "experience": "신입·경력",
   "salary": "3,200 만원",
   "deadline": "2027-01-01",
-  "deadline_ts": 1798815557,
+  "deadline_ts": 1798815563,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55729410",
   "status": "진행중"
  },
@@ -22376,7 +22376,7 @@
   "deadline": "2026-12-16",
   "deadline_ts": 1797433157,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55729256",
-  "status": "진행중"
+  "status": "마감"
  },
  "55735752": {
   "body_words": "원가 결산 제조 기계 외부감사 부가세 erp 더존 sap 상장",
@@ -22391,7 +22391,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-18",
-  "deadline_ts": 1797605957,
+  "deadline_ts": 1797605963,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55735752",
   "status": "진행중"
  },
@@ -22408,7 +22408,7 @@
   "experience": "신입·경력",
   "salary": "면접 후 결정",
   "deadline": "2027-01-31",
-  "deadline_ts": 1801407557,
+  "deadline_ts": 1801407563,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55730078",
   "status": "진행중"
  },
@@ -22561,7 +22561,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729160,
+  "deadline_ts": 1798729166,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55720401",
   "status": "진행중"
  },
@@ -22629,7 +22629,7 @@
   "experience": "경력무관",
   "salary": "2,700 만원",
   "deadline": "2027-01-31",
-  "deadline_ts": 1801407563,
+  "deadline_ts": 1801407569,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55736420",
   "status": "진행중"
  },
@@ -22663,7 +22663,7 @@
   "experience": "경력1년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-02",
-  "deadline_ts": 1798901947,
+  "deadline_ts": 1798901952,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747443",
   "status": "진행중"
  },
@@ -22714,7 +22714,7 @@
   "experience": "신입·경력",
   "salary": "면접 후 결정",
   "deadline": "2027-02-01",
-  "deadline_ts": 1801493947,
+  "deadline_ts": 1801493952,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55745853",
   "status": "진행중"
  },
@@ -22748,7 +22748,7 @@
   "experience": "경력무관",
   "salary": "",
   "deadline": "2027-02-01",
-  "deadline_ts": 1801493944,
+  "deadline_ts": 1801493948,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55745124",
   "status": "진행중"
  },
@@ -22765,7 +22765,7 @@
   "experience": "경력1년↑",
   "salary": "",
   "deadline": "2027-01-02",
-  "deadline_ts": 1798901947,
+  "deadline_ts": 1798901952,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55744804",
   "status": "진행중"
  },
@@ -22782,7 +22782,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-02",
-  "deadline_ts": 1798901947,
+  "deadline_ts": 1798901952,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55744710",
   "status": "진행중"
  },
@@ -22816,7 +22816,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-02-01",
-  "deadline_ts": 1801493947,
+  "deadline_ts": 1801493952,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743948",
   "status": "진행중"
  },
@@ -22833,7 +22833,7 @@
   "experience": "신입",
   "salary": "3,396 만원",
   "deadline": "2026-12-20",
-  "deadline_ts": 1797778747,
+  "deadline_ts": 1797778752,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743066",
   "status": "진행중"
  },
@@ -22850,7 +22850,7 @@
   "experience": "경력무관",
   "salary": "",
   "deadline": "2027-02-01",
-  "deadline_ts": 1801493947,
+  "deadline_ts": 1801493952,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55742929",
   "status": "진행중"
  },
@@ -22867,7 +22867,7 @@
   "experience": "경력",
   "salary": "면접 후 결정",
   "deadline": "2027-01-02",
-  "deadline_ts": 1798901947,
+  "deadline_ts": 1798901952,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55742406",
   "status": "진행중"
  },
@@ -22884,7 +22884,7 @@
   "experience": "경력3년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-02-01",
-  "deadline_ts": 1801493947,
+  "deadline_ts": 1801493952,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55741446",
   "status": "진행중"
  },
@@ -22901,7 +22901,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-20",
-  "deadline_ts": 1797778747,
+  "deadline_ts": 1797778752,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55740209",
   "status": "진행중"
  },
@@ -22918,7 +22918,7 @@
   "experience": "경력무관",
   "salary": "3,200 만원",
   "deadline": "2027-01-02",
-  "deadline_ts": 1798901947,
+  "deadline_ts": 1798901952,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55739910",
   "status": "진행중"
  },
@@ -22935,7 +22935,7 @@
   "experience": "경력 1~3년",
   "salary": "3,000 만원",
   "deadline": "2027-01-05",
-  "deadline_ts": 1799161147,
+  "deadline_ts": 1799161152,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55733471",
   "status": "진행중"
  },
@@ -22971,7 +22971,7 @@
   "deadline": "2026-12-16",
   "deadline_ts": 1797433147,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55716243",
-  "status": "진행중"
+  "status": "마감"
  },
  "55743619": {
   "body_words": "원가 결산 부가가치세 4대보험",
@@ -22988,7 +22988,7 @@
   "deadline": "채용시",
   "deadline_ts": 0,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743619",
-  "status": "진행중"
+  "status": "마감"
  },
  "55740805": {
   "body_words": "",
@@ -23020,7 +23020,7 @@
   "experience": "신입·경력",
   "salary": "면접 후 결정",
   "deadline": "2027-02-01",
-  "deadline_ts": 1801493954,
+  "deadline_ts": 1801493959,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55744163",
   "status": "진행중"
  },
@@ -23037,7 +23037,7 @@
   "experience": "신입",
   "salary": "4,393 만원",
   "deadline": "2027-01-02",
-  "deadline_ts": 1798901954,
+  "deadline_ts": 1798901959,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55739965",
   "status": "진행중"
  },
@@ -23054,7 +23054,7 @@
   "experience": "경력무관",
   "salary": "",
   "deadline": "2027-01-02",
-  "deadline_ts": 1798901957,
+  "deadline_ts": 1798901959,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55744742",
   "status": "진행중"
  },
@@ -23105,7 +23105,7 @@
   "experience": "경력7년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-02",
-  "deadline_ts": 1798901957,
+  "deadline_ts": 1798901963,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55739746",
   "status": "진행중"
  },
@@ -23122,7 +23122,7 @@
   "experience": "신입·경력",
   "salary": "면접 후 결정",
   "deadline": "2027-01-01",
-  "deadline_ts": 1798815557,
+  "deadline_ts": 1798815563,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55744202",
   "status": "진행중"
  },
@@ -23139,7 +23139,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-01",
-  "deadline_ts": 1798815557,
+  "deadline_ts": 1798815563,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55704422",
   "status": "진행중"
  },
@@ -23173,7 +23173,7 @@
   "experience": "경력 1~5년",
   "salary": "면접 후 결정",
   "deadline": "2027-01-02",
-  "deadline_ts": 1798901957,
+  "deadline_ts": 1798901963,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55742089",
   "status": "진행중"
  },
@@ -23241,7 +23241,7 @@
   "experience": "경력무관",
   "salary": "2,700 만원",
   "deadline": "2027-01-03",
-  "deadline_ts": 1798988363,
+  "deadline_ts": 1798988369,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55748528",
   "status": "진행중"
  },
@@ -23326,7 +23326,7 @@
   "experience": "경력무관",
   "salary": "3,500 만원",
   "deadline": "2027-01-03",
-  "deadline_ts": 1798988347,
+  "deadline_ts": 1798988352,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758381",
   "status": "진행중"
  },
@@ -23343,7 +23343,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-25",
-  "deadline_ts": 1798210747,
+  "deadline_ts": 1798210752,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758307",
   "status": "진행중"
  },
@@ -23394,7 +23394,7 @@
   "experience": "경력3년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-10",
-  "deadline_ts": 1799593147,
+  "deadline_ts": 1799593152,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55757083",
   "status": "진행중"
  },
@@ -23411,7 +23411,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-20",
-  "deadline_ts": 1797778747,
+  "deadline_ts": 1797778752,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55755694",
   "status": "진행중"
  },
@@ -23430,7 +23430,7 @@
   "deadline": "2027-01-03",
   "deadline_ts": 1798988347,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55755313",
-  "status": "진행중"
+  "status": "마감"
  },
  "55755224": {
   "body_words": "더존",
@@ -23445,7 +23445,7 @@
   "experience": "경력",
   "salary": "면접 후 결정",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729147,
+  "deadline_ts": 1798729152,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55755224",
   "status": "진행중"
  },
@@ -23462,7 +23462,7 @@
   "experience": "경력10년↑",
   "salary": "4,200 만원",
   "deadline": "2027-01-03",
-  "deadline_ts": 1798988347,
+  "deadline_ts": 1798988352,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55754757",
   "status": "진행중"
  },
@@ -23530,7 +23530,7 @@
   "experience": "경력무관",
   "salary": "",
   "deadline": "2027-01-03",
-  "deadline_ts": 1798988347,
+  "deadline_ts": 1798988352,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55753013",
   "status": "진행중"
  },
@@ -23547,7 +23547,7 @@
   "experience": "경력무관",
   "salary": "4,200 만원",
   "deadline": "2027-01-03",
-  "deadline_ts": 1798988347,
+  "deadline_ts": 1798988352,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55752542",
   "status": "진행중"
  },
@@ -23598,7 +23598,7 @@
   "experience": "경력",
   "salary": "면접 후 결정",
   "deadline": "2027-01-03",
-  "deadline_ts": 1798988354,
+  "deadline_ts": 1798988359,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55757502",
   "status": "진행중"
  },
@@ -23666,7 +23666,7 @@
   "experience": "신입·경력",
   "salary": "면접 후 결정",
   "deadline": "2027-02-04",
-  "deadline_ts": 1801753157,
+  "deadline_ts": 1801753163,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55752274",
   "status": "진행중"
  },
@@ -23683,7 +23683,7 @@
   "experience": "경력2년↑",
   "salary": "3,000 만원",
   "deadline": "2026-12-18",
-  "deadline_ts": 1797605960,
+  "deadline_ts": 1797605963,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55760366",
   "status": "진행중"
  },
@@ -23700,7 +23700,7 @@
   "experience": "경력무관",
   "salary": "2,760 만원",
   "deadline": "2026-12-18",
-  "deadline_ts": 1797605960,
+  "deadline_ts": 1797605966,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55760297",
   "status": "진행중"
  },
@@ -23717,7 +23717,7 @@
   "experience": "신입",
   "salary": "2,700 만원",
   "deadline": "2026-12-25",
-  "deadline_ts": 1798210760,
+  "deadline_ts": 1798210766,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55760289",
   "status": "진행중"
  },
@@ -23768,7 +23768,7 @@
   "experience": "경력5년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-03",
-  "deadline_ts": 1798988363,
+  "deadline_ts": 1798988369,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55752629",
   "status": "진행중"
  },
@@ -23802,7 +23802,7 @@
   "experience": "경력5년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-07",
-  "deadline_ts": 1799333947,
+  "deadline_ts": 1799333952,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55783816",
   "status": "진행중"
  },
@@ -23819,7 +23819,7 @@
   "experience": "경력5년↑",
   "salary": "면접 후 결정",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729147,
+  "deadline_ts": 1798729152,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55649170",
   "status": "진행중"
  },
@@ -23836,7 +23836,7 @@
   "experience": "경력10년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-07",
-  "deadline_ts": 1799333947,
+  "deadline_ts": 1799333952,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55782723",
   "status": "진행중"
  },
@@ -23870,7 +23870,7 @@
   "experience": "경력무관",
   "salary": "",
   "deadline": "2027-02-06",
-  "deadline_ts": 1801925947,
+  "deadline_ts": 1801925952,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55781320",
   "status": "진행중"
  },
@@ -23921,7 +23921,7 @@
   "experience": "경력2년↑",
   "salary": "3,400 만원",
   "deadline": "2027-01-07",
-  "deadline_ts": 1799333947,
+  "deadline_ts": 1799333952,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55780370",
   "status": "진행중"
  },
@@ -23955,7 +23955,7 @@
   "experience": "경력8년↑",
   "salary": "면접 후 결정",
   "deadline": "2026-12-21",
-  "deadline_ts": 1797865147,
+  "deadline_ts": 1797865152,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55775987",
   "status": "진행중"
  },
@@ -23972,7 +23972,7 @@
   "experience": "경력 5~15년",
   "salary": "면접 후 결정",
   "deadline": "2027-01-06",
-  "deadline_ts": 1799247547,
+  "deadline_ts": 1799247552,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55775035",
   "status": "진행중"
  },
@@ -23989,7 +23989,7 @@
   "experience": "경력2년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-02-05",
-  "deadline_ts": 1801839547,
+  "deadline_ts": 1801839552,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55774060",
   "status": "진행중"
  },
@@ -24006,7 +24006,7 @@
   "experience": "경력",
   "salary": "면접 후 결정",
   "deadline": "2027-02-05",
-  "deadline_ts": 1801839547,
+  "deadline_ts": 1801839552,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55773454",
   "status": "진행중"
  },
@@ -24057,7 +24057,7 @@
   "experience": "경력 2~5년",
   "salary": "면접 후 결정",
   "deadline": "2027-01-06",
-  "deadline_ts": 1799247547,
+  "deadline_ts": 1799247552,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758082",
   "status": "진행중"
  },
@@ -24074,7 +24074,7 @@
   "experience": "경력",
   "salary": "3,000 만원",
   "deadline": "2027-01-06",
-  "deadline_ts": 1799247547,
+  "deadline_ts": 1799247552,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55769161",
   "status": "진행중"
  },
@@ -24091,7 +24091,7 @@
   "experience": "경력무관",
   "salary": "3,236 만원",
   "deadline": "2027-01-06",
-  "deadline_ts": 1799247547,
+  "deadline_ts": 1799247552,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55768785",
   "status": "진행중"
  },
@@ -24125,7 +24125,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-21",
-  "deadline_ts": 1797865147,
+  "deadline_ts": 1797865152,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55767957",
   "status": "진행중"
  },
@@ -24142,7 +24142,7 @@
   "experience": "경력무관",
   "salary": "",
   "deadline": "2027-01-06",
-  "deadline_ts": 1799247547,
+  "deadline_ts": 1799247552,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55766706",
   "status": "진행중"
  },
@@ -24159,7 +24159,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-06",
-  "deadline_ts": 1799247547,
+  "deadline_ts": 1799247552,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55766605",
   "status": "진행중"
  },
@@ -24176,7 +24176,7 @@
   "experience": "신입",
   "salary": "면접 후 결정",
   "deadline": "2027-02-05",
-  "deadline_ts": 1801839547,
+  "deadline_ts": 1801839552,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55766520",
   "status": "진행중"
  },
@@ -24193,7 +24193,7 @@
   "experience": "경력5년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-07",
-  "deadline_ts": 1799333954,
+  "deadline_ts": 1799333959,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55782635",
   "status": "진행중"
  },
@@ -24210,7 +24210,7 @@
   "experience": "경력무관",
   "salary": "3,000 만원",
   "deadline": "2027-01-06",
-  "deadline_ts": 1799247554,
+  "deadline_ts": 1799247559,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55774271",
   "status": "진행중"
  },
@@ -24244,7 +24244,7 @@
   "experience": "경력무관",
   "salary": "3,400 만원",
   "deadline": "2027-01-06",
-  "deadline_ts": 1799247554,
+  "deadline_ts": 1799247559,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55770486",
   "status": "진행중"
  },
@@ -24261,7 +24261,7 @@
   "experience": "경력2년↑",
   "salary": "",
   "deadline": "2027-01-06",
-  "deadline_ts": 1799247554,
+  "deadline_ts": 1799247559,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55769027",
   "status": "진행중"
  },
@@ -24278,7 +24278,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-06",
-  "deadline_ts": 1799247554,
+  "deadline_ts": 1799247559,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55768346",
   "status": "진행중"
  },
@@ -24295,7 +24295,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-02-06",
-  "deadline_ts": 1801925954,
+  "deadline_ts": 1801925959,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55782584",
   "status": "진행중"
  },
@@ -24312,7 +24312,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-06",
-  "deadline_ts": 1799247554,
+  "deadline_ts": 1799247559,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55774091",
   "status": "진행중"
  },
@@ -24329,7 +24329,7 @@
   "experience": "경력무관",
   "salary": "3,000 만원",
   "deadline": "2027-01-06",
-  "deadline_ts": 1799247554,
+  "deadline_ts": 1799247559,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55773317",
   "status": "진행중"
  },
@@ -24346,7 +24346,7 @@
   "experience": "경력3년↑",
   "salary": "2,800 만원",
   "deadline": "2027-01-06",
-  "deadline_ts": 1799247554,
+  "deadline_ts": 1799247559,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55771514",
   "status": "진행중"
  },
@@ -24380,7 +24380,7 @@
   "experience": "경력무관",
   "salary": "",
   "deadline": "2027-01-06",
-  "deadline_ts": 1799247554,
+  "deadline_ts": 1799247559,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55769391",
   "status": "진행중"
  },
@@ -24397,7 +24397,7 @@
   "experience": "경력10년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-06",
-  "deadline_ts": 1799247557,
+  "deadline_ts": 1799247559,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55773068",
   "status": "진행중"
  },
@@ -24465,7 +24465,7 @@
   "experience": "신입·경력",
   "salary": "면접 후 결정",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729157,
+  "deadline_ts": 1798729163,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55757561",
   "status": "진행중"
  },
@@ -24584,7 +24584,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-08",
-  "deadline_ts": 1799420347,
+  "deadline_ts": 1799420352,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55793077",
   "status": "진행중"
  },
@@ -24601,7 +24601,7 @@
   "experience": "경력3년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-02-04",
-  "deadline_ts": 1801753144,
+  "deadline_ts": 1801753148,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55769929",
   "status": "진행중"
  },
@@ -24618,7 +24618,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-08",
-  "deadline_ts": 1799420347,
+  "deadline_ts": 1799420352,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55792538",
   "status": "진행중"
  },
@@ -24652,7 +24652,7 @@
   "experience": "경력무관",
   "salary": "",
   "deadline": "2027-01-07",
-  "deadline_ts": 1799333947,
+  "deadline_ts": 1799333952,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55787425",
   "status": "진행중"
  },
@@ -24669,7 +24669,7 @@
   "experience": "경력무관",
   "salary": "",
   "deadline": "2026-12-25",
-  "deadline_ts": 1798210747,
+  "deadline_ts": 1798210752,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55787363",
   "status": "진행중"
  },
@@ -24686,7 +24686,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-07",
-  "deadline_ts": 1799333944,
+  "deadline_ts": 1799333948,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55787264",
   "status": "진행중"
  },
@@ -24703,7 +24703,7 @@
   "experience": "경력1년↑",
   "salary": "",
   "deadline": "2027-01-07",
-  "deadline_ts": 1799333947,
+  "deadline_ts": 1799333952,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55786547",
   "status": "진행중"
  },
@@ -24720,7 +24720,7 @@
   "experience": "신입·경력",
   "salary": "2,685 만원",
   "deadline": "2026-12-29",
-  "deadline_ts": 1798556347,
+  "deadline_ts": 1798556352,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55786351",
   "status": "진행중"
  },
@@ -24737,7 +24737,7 @@
   "experience": "경력",
   "salary": "2,800 만원",
   "deadline": "2027-02-06",
-  "deadline_ts": 1801925947,
+  "deadline_ts": 1801925952,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55786194",
   "status": "진행중"
  },
@@ -24756,7 +24756,7 @@
   "deadline": "2026-12-18",
   "deadline_ts": 1797605947,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55786108",
-  "status": "진행중"
+  "status": "마감"
  },
  "55785845": {
   "body_words": "4대보험",
@@ -24771,7 +24771,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-07",
-  "deadline_ts": 1799333947,
+  "deadline_ts": 1799333952,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55785845",
   "status": "진행중"
  },
@@ -24788,7 +24788,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-07",
-  "deadline_ts": 1799333947,
+  "deadline_ts": 1799333952,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55785797",
   "status": "진행중"
  },
@@ -24805,7 +24805,7 @@
   "experience": "경력무관",
   "salary": "3,000 만원",
   "deadline": "2026-12-27",
-  "deadline_ts": 1798383547,
+  "deadline_ts": 1798383552,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55785350",
   "status": "진행중"
  },
@@ -24856,7 +24856,7 @@
   "experience": "경력 1~5년",
   "salary": "면접 후 결정",
   "deadline": "2027-01-07",
-  "deadline_ts": 1799333947,
+  "deadline_ts": 1799333952,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55783950",
   "status": "진행중"
  },
@@ -24873,7 +24873,7 @@
   "experience": "경력 5~10년",
   "salary": "면접 후 결정",
   "deadline": "2027-01-08",
-  "deadline_ts": 1799420354,
+  "deadline_ts": 1799420359,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55792415",
   "status": "진행중"
  },
@@ -24890,7 +24890,7 @@
   "experience": "경력 10~20년",
   "salary": "면접 후 결정",
   "deadline": "2026-12-23",
-  "deadline_ts": 1798037954,
+  "deadline_ts": 1798037959,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55788007",
   "status": "진행중"
  },
@@ -24907,7 +24907,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-07",
-  "deadline_ts": 1799333954,
+  "deadline_ts": 1799333959,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55784068",
   "status": "진행중"
  },
@@ -24924,7 +24924,7 @@
   "experience": "경력무관",
   "salary": "3,000 만원",
   "deadline": "2027-01-07",
-  "deadline_ts": 1799333954,
+  "deadline_ts": 1799333959,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55786926",
   "status": "진행중"
  },
@@ -24958,7 +24958,7 @@
   "experience": "경력무관",
   "salary": "2,800 만원",
   "deadline": "2027-02-06",
-  "deadline_ts": 1801925957,
+  "deadline_ts": 1801925963,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55785540",
   "status": "진행중"
  },
@@ -25043,7 +25043,7 @@
   "experience": "경력무관",
   "salary": "2,800 만원",
   "deadline": "2026-12-22",
-  "deadline_ts": 1797951560,
+  "deadline_ts": 1797951566,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55789017",
   "status": "진행중"
  },
@@ -25060,7 +25060,7 @@
   "experience": "경력무관",
   "salary": "3,560 만원",
   "deadline": "2026-12-23",
-  "deadline_ts": 1798037963,
+  "deadline_ts": 1798037966,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55789049",
   "status": "진행중"
  },
@@ -25111,7 +25111,7 @@
   "experience": "경력3년↑",
   "salary": "면접 후 결정",
   "deadline": "2026-12-20",
-  "deadline_ts": 1797778744,
+  "deadline_ts": 1797778748,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794068",
   "status": "진행중"
  },
@@ -25128,7 +25128,7 @@
   "experience": "경력5년↑",
   "salary": "3,000 만원",
   "deadline": "2027-01-09",
-  "deadline_ts": 1799506744,
+  "deadline_ts": 1799506752,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805317",
   "status": "진행중"
  },
@@ -25145,7 +25145,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-09",
-  "deadline_ts": 1799506744,
+  "deadline_ts": 1799506752,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805246",
   "status": "진행중"
  },
@@ -25162,7 +25162,7 @@
   "experience": "경력 7~20년",
   "salary": "5,500 만원",
   "deadline": "2027-01-09",
-  "deadline_ts": 1799506744,
+  "deadline_ts": 1799506752,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805161",
   "status": "진행중"
  },
@@ -25179,7 +25179,7 @@
   "experience": "경력무관",
   "salary": "2,589 만원",
   "deadline": "2027-01-09",
-  "deadline_ts": 1799506744,
+  "deadline_ts": 1799506752,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55804128",
   "status": "진행중"
  },
@@ -25198,7 +25198,7 @@
   "deadline": "2026-12-18",
   "deadline_ts": 1797605944,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55798012",
-  "status": "진행중"
+  "status": "마감"
  },
  "55801968": {
   "body_words": "",
@@ -25213,7 +25213,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-02-07",
-  "deadline_ts": 1802012344,
+  "deadline_ts": 1802012352,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55801968",
   "status": "진행중"
  },
@@ -25247,7 +25247,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-08",
-  "deadline_ts": 1799420344,
+  "deadline_ts": 1799420352,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55798934",
   "status": "진행중"
  },
@@ -25264,7 +25264,7 @@
   "experience": "경력1년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-08",
-  "deadline_ts": 1799420344,
+  "deadline_ts": 1799420352,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55798861",
   "status": "진행중"
  },
@@ -25283,7 +25283,7 @@
   "deadline": "2027-01-08",
   "deadline_ts": 1799420344,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55798529",
-  "status": "진행중"
+  "status": "마감"
  },
  "55798496": {
   "body_words": "원가",
@@ -25317,7 +25317,7 @@
   "deadline": "2026-12-16",
   "deadline_ts": 1797433144,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55798412",
-  "status": "진행중"
+  "status": "마감"
  },
  "55797257": {
   "body_words": "부가세 더존 차장",
@@ -25332,7 +25332,7 @@
   "experience": "신입·경력",
   "salary": "면접 후 결정",
   "deadline": "2027-01-08",
-  "deadline_ts": 1799420344,
+  "deadline_ts": 1799420352,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797257",
   "status": "진행중"
  },
@@ -25366,7 +25366,7 @@
   "experience": "경력1년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-08",
-  "deadline_ts": 1799420344,
+  "deadline_ts": 1799420352,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55796575",
   "status": "진행중"
  },
@@ -25383,7 +25383,7 @@
   "experience": "경력",
   "salary": "면접 후 결정",
   "deadline": "2027-01-08",
-  "deadline_ts": 1799420344,
+  "deadline_ts": 1799420348,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55795121",
   "status": "진행중"
  },
@@ -25402,7 +25402,7 @@
   "deadline": "2027-01-09",
   "deadline_ts": 1799506754,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55799240",
-  "status": "진행중"
+  "status": "마감"
  },
  "55806481": {
   "body_words": "",
@@ -25417,7 +25417,7 @@
   "experience": "경력3년↑",
   "salary": "3,500 만원",
   "deadline": "2027-01-31",
-  "deadline_ts": 1801407554,
+  "deadline_ts": 1801407559,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55806481",
   "status": "진행중"
  },
@@ -25434,7 +25434,7 @@
   "experience": "경력5년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-08",
-  "deadline_ts": 1799420354,
+  "deadline_ts": 1799420359,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55796439",
   "status": "진행중"
  },
@@ -25470,7 +25470,7 @@
   "deadline": "2027-01-09",
   "deadline_ts": 1799506754,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803335",
-  "status": "진행중"
+  "status": "마감"
  },
  "55795460": {
   "body_words": "",
@@ -25485,7 +25485,7 @@
   "experience": "경력",
   "salary": "면접 후 결정",
   "deadline": "2027-02-07",
-  "deadline_ts": 1802012354,
+  "deadline_ts": 1802012359,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55795460",
   "status": "진행중"
  },
@@ -25502,7 +25502,7 @@
   "experience": "경력3년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-08",
-  "deadline_ts": 1799420354,
+  "deadline_ts": 1799420359,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794164",
   "status": "진행중"
  },
@@ -25536,7 +25536,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-20",
-  "deadline_ts": 1797778754,
+  "deadline_ts": 1797778759,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794653",
   "status": "진행중"
  },
@@ -25555,7 +25555,7 @@
   "deadline": "2026-12-18",
   "deadline_ts": 1797605957,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55799483",
-  "status": "진행중"
+  "status": "마감"
  },
  "55798532": {
   "body_words": "",
@@ -25570,7 +25570,7 @@
   "experience": "경력 9~17년",
   "salary": "면접 후 결정",
   "deadline": "2027-01-08",
-  "deadline_ts": 1799420357,
+  "deadline_ts": 1799420363,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55798532",
   "status": "진행중"
  },
@@ -25621,7 +25621,7 @@
   "experience": "경력3년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-08",
-  "deadline_ts": 1799420357,
+  "deadline_ts": 1799420363,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55793264",
   "status": "진행중"
  },
@@ -25638,7 +25638,7 @@
   "experience": "경력3년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-09",
-  "deadline_ts": 1799506757,
+  "deadline_ts": 1799506763,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805784",
   "status": "진행중"
  },
@@ -25655,7 +25655,7 @@
   "experience": "경력3년↑",
   "salary": "",
   "deadline": "2027-01-08",
-  "deadline_ts": 1799420357,
+  "deadline_ts": 1799420363,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797598",
   "status": "진행중"
  },
@@ -25672,7 +25672,7 @@
   "experience": "경력 5~10년",
   "salary": "",
   "deadline": "2027-01-08",
-  "deadline_ts": 1799420357,
+  "deadline_ts": 1799420363,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55793464",
   "status": "진행중"
  },
@@ -25689,7 +25689,7 @@
   "experience": "경력2년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-09",
-  "deadline_ts": 1799506757,
+  "deadline_ts": 1799506763,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55807317",
   "status": "진행중"
  },
@@ -25706,7 +25706,7 @@
   "experience": "신입·경력",
   "salary": "면접 후 결정",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729157,
+  "deadline_ts": 1798729163,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55793757",
   "status": "진행중"
  },
@@ -25723,7 +25723,7 @@
   "experience": "신입·경력",
   "salary": "면접 후 결정",
   "deadline": "2026-12-20",
-  "deadline_ts": 1797778757,
+  "deadline_ts": 1797778763,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797125",
   "status": "진행중"
  },
@@ -25740,7 +25740,7 @@
   "experience": "경력12년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-09",
-  "deadline_ts": 1799506757,
+  "deadline_ts": 1799506763,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805631",
   "status": "진행중"
  },
@@ -25774,7 +25774,7 @@
   "experience": "신입",
   "salary": "3,120 만원",
   "deadline": "2026-12-23",
-  "deadline_ts": 1798037960,
+  "deadline_ts": 1798037966,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55800211",
   "status": "진행중"
  },
@@ -25791,7 +25791,7 @@
   "experience": "경력무관",
   "salary": "2,832 만원",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729160,
+  "deadline_ts": 1798729163,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55800206",
   "status": "진행중"
  },
@@ -25825,7 +25825,7 @@
   "experience": "신입",
   "salary": "3,120 만원",
   "deadline": "2026-12-23",
-  "deadline_ts": 1798037960,
+  "deadline_ts": 1798037966,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55800198",
   "status": "진행중"
  },
@@ -25859,7 +25859,7 @@
   "experience": "경력3년↑",
   "salary": "3,000 만원",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729160,
+  "deadline_ts": 1798729166,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55800123",
   "status": "진행중"
  },
@@ -25876,7 +25876,7 @@
   "experience": "경력2년↑",
   "salary": "3,000 만원",
   "deadline": "2026-12-23",
-  "deadline_ts": 1798037960,
+  "deadline_ts": 1798037966,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55800073",
   "status": "진행중"
  },
@@ -25910,7 +25910,7 @@
   "experience": "경력3년↑",
   "salary": "",
   "deadline": "2026-12-24",
-  "deadline_ts": 1798124360,
+  "deadline_ts": 1798124366,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55800355",
   "status": "진행중"
  },
@@ -25944,7 +25944,7 @@
   "experience": "경력무관",
   "salary": "3,000 만원",
   "deadline": "2026-12-22",
-  "deadline_ts": 1797951563,
+  "deadline_ts": 1797951569,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55800214",
   "status": "진행중"
  },
@@ -25961,7 +25961,7 @@
   "experience": "경력1년↑",
   "salary": "3,240 만원",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729163,
+  "deadline_ts": 1798729169,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55800249",
   "status": "진행중"
  },
@@ -25978,7 +25978,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2026-12-20",
-  "deadline_ts": 1797778744,
+  "deadline_ts": 1797778748,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805125",
   "status": "진행중"
  },
@@ -25995,7 +25995,7 @@
   "experience": "경력무관",
   "salary": "",
   "deadline": "2027-01-10",
-  "deadline_ts": 1799593144,
+  "deadline_ts": 1799593148,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819140",
   "status": "진행중"
  },
@@ -26012,7 +26012,7 @@
   "experience": "경력2년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-10",
-  "deadline_ts": 1799593144,
+  "deadline_ts": 1799593148,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55818847",
   "status": "진행중"
  },
@@ -26029,7 +26029,7 @@
   "experience": "경력5년↑",
   "salary": "3,600 만원",
   "deadline": "2027-01-10",
-  "deadline_ts": 1799593144,
+  "deadline_ts": 1799593148,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55818785",
   "status": "진행중"
  },
@@ -26046,7 +26046,7 @@
   "experience": "경력7년↑",
   "salary": "면접 후 결정",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729144,
+  "deadline_ts": 1798729148,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55818275",
   "status": "진행중"
  },
@@ -26063,7 +26063,7 @@
   "experience": "신입·경력",
   "salary": "면접 후 결정",
   "deadline": "2027-01-10",
-  "deadline_ts": 1799593144,
+  "deadline_ts": 1799593148,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55815954",
   "status": "진행중"
  },
@@ -26097,7 +26097,7 @@
   "experience": "경력2년↑",
   "salary": "3,600 만원",
   "deadline": "2026-12-30",
-  "deadline_ts": 1798642744,
+  "deadline_ts": 1798642748,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55815516",
   "status": "진행중"
  },
@@ -26114,7 +26114,7 @@
   "experience": "경력",
   "salary": "면접 후 결정",
   "deadline": "2027-01-10",
-  "deadline_ts": 1799593144,
+  "deadline_ts": 1799593148,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55814291",
   "status": "진행중"
  },
@@ -26131,7 +26131,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-06",
-  "deadline_ts": 1799247544,
+  "deadline_ts": 1799247548,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55775554",
   "status": "진행중"
  },
@@ -26148,7 +26148,7 @@
   "experience": "경력6년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-09",
-  "deadline_ts": 1799506744,
+  "deadline_ts": 1799506748,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55810309",
   "status": "진행중"
  },
@@ -26165,7 +26165,7 @@
   "experience": "경력 3~12년",
   "salary": "면접 후 결정",
   "deadline": "2027-01-09",
-  "deadline_ts": 1799506744,
+  "deadline_ts": 1799506748,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55810170",
   "status": "진행중"
  },
@@ -26182,7 +26182,7 @@
   "experience": "경력2년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-09",
-  "deadline_ts": 1799506744,
+  "deadline_ts": 1799506748,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809895",
   "status": "진행중"
  },
@@ -26233,7 +26233,7 @@
   "experience": "경력",
   "salary": "면접 후 결정",
   "deadline": "2027-02-09",
-  "deadline_ts": 1802185154,
+  "deadline_ts": 1802185159,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55816884",
   "status": "진행중"
  },
@@ -26250,7 +26250,7 @@
   "experience": "신입·경력",
   "salary": "4,500 만원",
   "deadline": "2027-01-09",
-  "deadline_ts": 1799506754,
+  "deadline_ts": 1799506759,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808417",
   "status": "진행중"
  },
@@ -26284,7 +26284,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-10",
-  "deadline_ts": 1799593157,
+  "deadline_ts": 1799593163,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55815169",
   "status": "진행중"
  },
@@ -26301,7 +26301,7 @@
   "experience": "경력3년↑",
   "salary": "면접 후 결정",
   "deadline": "2026-12-22",
-  "deadline_ts": 1797951557,
+  "deadline_ts": 1797951563,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55810029",
   "status": "진행중"
  },
@@ -26335,7 +26335,7 @@
   "experience": "경력무관",
   "salary": "2,600 만원",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729157,
+  "deadline_ts": 1798729163,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55815574",
   "status": "진행중"
  },
@@ -26471,7 +26471,7 @@
   "experience": "경력무관",
   "salary": "2,800 만원",
   "deadline": "2026-12-23",
-  "deadline_ts": 1798037963,
+  "deadline_ts": 1798037969,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808963",
   "status": "진행중"
  },
@@ -26488,7 +26488,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-13",
-  "deadline_ts": 1799852344,
+  "deadline_ts": 1799852348,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833554",
   "status": "진행중"
  },
@@ -26505,7 +26505,7 @@
   "experience": "경력",
   "salary": "",
   "deadline": "2027-01-13",
-  "deadline_ts": 1799852344,
+  "deadline_ts": 1799852348,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833407",
   "status": "진행중"
  },
@@ -26522,7 +26522,7 @@
   "experience": "경력무관",
   "salary": "",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729144,
+  "deadline_ts": 1798729148,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833189",
   "status": "진행중"
  },
@@ -26539,7 +26539,7 @@
   "experience": "경력8년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-13",
-  "deadline_ts": 1799852344,
+  "deadline_ts": 1799852348,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55832944",
   "status": "진행중"
  },
@@ -26556,7 +26556,7 @@
   "experience": "경력",
   "salary": "면접 후 결정",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729144,
+  "deadline_ts": 1798729148,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55832476",
   "status": "진행중"
  },
@@ -26573,7 +26573,7 @@
   "experience": "경력무관",
   "salary": "2,800 만원",
   "deadline": "2027-01-13",
-  "deadline_ts": 1799852344,
+  "deadline_ts": 1799852348,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55830897",
   "status": "진행중"
  },
@@ -26590,7 +26590,7 @@
   "experience": "경력무관",
   "salary": "2,800 만원",
   "deadline": "2027-01-13",
-  "deadline_ts": 1799852344,
+  "deadline_ts": 1799852348,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55830883",
   "status": "진행중"
  },
@@ -26607,7 +26607,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-13",
-  "deadline_ts": 1799852344,
+  "deadline_ts": 1799852348,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55830717",
   "status": "진행중"
  },
@@ -26624,7 +26624,7 @@
   "experience": "경력1년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-13",
-  "deadline_ts": 1799852344,
+  "deadline_ts": 1799852348,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55830353",
   "status": "진행중"
  },
@@ -26641,7 +26641,7 @@
   "experience": "경력3년↑",
   "salary": "3,100 만원",
   "deadline": "2027-01-31",
-  "deadline_ts": 1801407544,
+  "deadline_ts": 1801407548,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55830148",
   "status": "진행중"
  },
@@ -26658,7 +26658,7 @@
   "experience": "경력3년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-17",
-  "deadline_ts": 1800197944,
+  "deadline_ts": 1800197948,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829159",
   "status": "진행중"
  },
@@ -26675,7 +26675,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-17",
-  "deadline_ts": 1800197944,
+  "deadline_ts": 1800197948,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829044",
   "status": "진행중"
  },
@@ -26684,12 +26684,12 @@
   "page_salary": "면접 후 결정",
   "first_seen": "2026-12-14",
   "reminded": false,
-  "score": -2,
-  "why": "경리-2",
+  "score": -4,
+  "why": "경리-2, 저연차-2",
   "company": "아진테크(주)",
-  "title": "[정규직] 관리부 신입&경력직 모집 공고",
+  "title": "[정규직] 관리부 신입 모집 공고",
   "location": "부산 강서구",
-  "experience": "신입·경력",
+  "experience": "신입",
   "salary": "면접 후 결정",
   "deadline": "채용시",
   "deadline_ts": 0,
@@ -26709,7 +26709,7 @@
   "experience": "경력10년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-13",
-  "deadline_ts": 1799852344,
+  "deadline_ts": 1799852348,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55827717",
   "status": "진행중"
  },
@@ -26726,7 +26726,7 @@
   "experience": "신입",
   "salary": "3,300 만원",
   "deadline": "2026-12-18",
-  "deadline_ts": 1797605944,
+  "deadline_ts": 1797605948,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55827591",
   "status": "진행중"
  },
@@ -26743,7 +26743,7 @@
   "experience": "경력2년↑",
   "salary": "3,400 만원",
   "deadline": "2027-01-31",
-  "deadline_ts": 1801407544,
+  "deadline_ts": 1801407548,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55827199",
   "status": "진행중"
  },
@@ -26760,7 +26760,7 @@
   "experience": "경력2년↑",
   "salary": "",
   "deadline": "2027-01-12",
-  "deadline_ts": 1799765944,
+  "deadline_ts": 1799765948,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55826282",
   "status": "진행중"
  },
@@ -26777,7 +26777,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-11",
-  "deadline_ts": 1799679544,
+  "deadline_ts": 1799679548,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55825227",
   "status": "진행중"
  },
@@ -26794,7 +26794,7 @@
   "experience": "경력 12~20년",
   "salary": "면접 후 결정",
   "deadline": "2026-12-27",
-  "deadline_ts": 1798383544,
+  "deadline_ts": 1798383548,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55824925",
   "status": "진행중"
  },
@@ -26813,7 +26813,7 @@
   "deadline": "2027-01-10",
   "deadline_ts": 1799593144,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819709",
-  "status": "진행중"
+  "status": "마감"
  },
  "55833521": {
   "body_words": "결산 제조 조선 선박 기계 부가세 4대보험 더존",
@@ -26828,7 +26828,7 @@
   "experience": "경력3년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-13",
-  "deadline_ts": 1799852354,
+  "deadline_ts": 1799852359,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833521",
   "status": "진행중"
  },
@@ -26845,7 +26845,7 @@
   "experience": "신입·경력",
   "salary": "면접 후 결정",
   "deadline": "2027-02-12",
-  "deadline_ts": 1802444354,
+  "deadline_ts": 1802444356,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55830705",
   "status": "진행중"
  },
@@ -26862,7 +26862,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-02-12",
-  "deadline_ts": 1802444354,
+  "deadline_ts": 1802444359,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831499",
   "status": "진행중"
  },
@@ -26879,7 +26879,7 @@
   "experience": "경력3년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-13",
-  "deadline_ts": 1799852354,
+  "deadline_ts": 1799852359,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55830302",
   "status": "진행중"
  },
@@ -26896,7 +26896,7 @@
   "experience": "신입",
   "salary": "면접 후 결정",
   "deadline": "2027-01-31",
-  "deadline_ts": 1801407554,
+  "deadline_ts": 1801407559,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55828040",
   "status": "진행중"
  },
@@ -26913,7 +26913,7 @@
   "experience": "경력7년↑",
   "salary": "면접 후 결정",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729154,
+  "deadline_ts": 1798729159,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55827394",
   "status": "진행중"
  },
@@ -26930,7 +26930,7 @@
   "experience": "경력2년↑",
   "salary": "",
   "deadline": "2027-01-13",
-  "deadline_ts": 1799852354,
+  "deadline_ts": 1799852359,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831192",
   "status": "진행중"
  },
@@ -26947,7 +26947,7 @@
   "experience": "경력 5~10년",
   "salary": "면접 후 결정",
   "deadline": "2027-01-13",
-  "deadline_ts": 1799852354,
+  "deadline_ts": 1799852359,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829816",
   "status": "진행중"
  },
@@ -26964,7 +26964,7 @@
   "experience": "신입·경력",
   "salary": "면접 후 결정",
   "deadline": "2027-02-12",
-  "deadline_ts": 1802444354,
+  "deadline_ts": 1802444359,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829204",
   "status": "진행중"
  },
@@ -26981,7 +26981,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-10",
-  "deadline_ts": 1799593154,
+  "deadline_ts": 1799593159,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819951",
   "status": "진행중"
  },
@@ -27015,7 +27015,7 @@
   "experience": "경력3년↑",
   "salary": "4,000 만원",
   "deadline": "2027-02-09",
-  "deadline_ts": 1802185157,
+  "deadline_ts": 1802185159,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819590",
   "status": "진행중"
  },
@@ -27049,7 +27049,7 @@
   "experience": "경력2년↑",
   "salary": "",
   "deadline": "2027-01-13",
-  "deadline_ts": 1799852357,
+  "deadline_ts": 1799852363,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55828497",
   "status": "진행중"
  },
@@ -27066,7 +27066,7 @@
   "experience": "경력 1~3년",
   "salary": "면접 후 결정",
   "deadline": "2027-02-09",
-  "deadline_ts": 1802185157,
+  "deadline_ts": 1802185163,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820169",
   "status": "진행중"
  },
@@ -27083,7 +27083,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-13",
-  "deadline_ts": 1799852357,
+  "deadline_ts": 1799852363,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55828214",
   "status": "진행중"
  },
@@ -27100,7 +27100,7 @@
   "experience": "신입·경력",
   "salary": "면접 후 결정",
   "deadline": "2026-12-27",
-  "deadline_ts": 1798383557,
+  "deadline_ts": 1798383563,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808058",
   "status": "진행중"
  },
@@ -27117,7 +27117,7 @@
   "experience": "신입·경력",
   "salary": "면접 후 결정",
   "deadline": "2026-12-27",
-  "deadline_ts": 1798383557,
+  "deadline_ts": 1798383563,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55804605",
   "status": "진행중"
  },
@@ -27134,7 +27134,7 @@
   "experience": "신입·경력",
   "salary": "면접 후 결정",
   "deadline": "2026-12-27",
-  "deadline_ts": 1798383557,
+  "deadline_ts": 1798383563,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55818955",
   "status": "진행중"
  },
@@ -27202,7 +27202,7 @@
   "experience": "경력5년↑",
   "salary": "3,300 만원",
   "deadline": "2026-12-28",
-  "deadline_ts": 1798469963,
+  "deadline_ts": 1798469969,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55821691",
   "status": "진행중"
  },
@@ -27236,7 +27236,7 @@
   "experience": "신입·경력",
   "salary": "면접 후 결정",
   "deadline": "2027-01-17",
-  "deadline_ts": 1800197944,
+  "deadline_ts": 1800197948,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833013",
   "status": "진행중"
  },
@@ -27253,7 +27253,7 @@
   "experience": "경력무관",
   "salary": "",
   "deadline": "2027-02-13",
-  "deadline_ts": 1802530744,
+  "deadline_ts": 1802530748,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55847954",
   "status": "진행중"
  },
@@ -27270,7 +27270,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-14",
-  "deadline_ts": 1799938744,
+  "deadline_ts": 1799938748,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55847343",
   "status": "진행중"
  },
@@ -27287,7 +27287,7 @@
   "experience": "경력15년↑",
   "salary": "면접 후 결정",
   "deadline": "2026-12-30",
-  "deadline_ts": 1798642744,
+  "deadline_ts": 1798642748,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55846634",
   "status": "진행중"
  },
@@ -27304,7 +27304,7 @@
   "experience": "경력무관",
   "salary": "2,800 만원",
   "deadline": "2027-01-14",
-  "deadline_ts": 1799938744,
+  "deadline_ts": 1799938748,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55846377",
   "status": "진행중"
  },
@@ -27321,7 +27321,7 @@
   "experience": "경력 3~10년",
   "salary": "면접 후 결정",
   "deadline": "2026-12-22",
-  "deadline_ts": 1797951544,
+  "deadline_ts": 1797951548,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55845455",
   "status": "진행중"
  },
@@ -27338,7 +27338,7 @@
   "experience": "경력 3~15년",
   "salary": "면접 후 결정",
   "deadline": "2026-12-29",
-  "deadline_ts": 1798556344,
+  "deadline_ts": 1798556348,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55845670",
   "status": "진행중"
  },
@@ -27355,7 +27355,7 @@
   "experience": "경력2년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-02-13",
-  "deadline_ts": 1802530744,
+  "deadline_ts": 1802530748,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55845506",
   "status": "진행중"
  },
@@ -27372,7 +27372,7 @@
   "experience": "신입·경력",
   "salary": "면접 후 결정",
   "deadline": "2027-01-14",
-  "deadline_ts": 1799938744,
+  "deadline_ts": 1799938748,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55845412",
   "status": "진행중"
  },
@@ -27389,7 +27389,7 @@
   "experience": "경력1년↑",
   "salary": "3,000 만원",
   "deadline": "2027-01-14",
-  "deadline_ts": 1799938744,
+  "deadline_ts": 1799938748,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55844976",
   "status": "진행중"
  },
@@ -27408,7 +27408,7 @@
   "deadline": "2027-02-01",
   "deadline_ts": 1801493944,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55740977",
-  "status": "진행중"
+  "status": "마감"
  },
  "55833963": {
   "body_words": "4대보험",
@@ -27440,7 +27440,7 @@
   "experience": "경력1년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-14",
-  "deadline_ts": 1799938744,
+  "deadline_ts": 1799938748,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843534",
   "status": "진행중"
  },
@@ -27457,7 +27457,7 @@
   "experience": "경력1년↑",
   "salary": "",
   "deadline": "2027-01-14",
-  "deadline_ts": 1799938744,
+  "deadline_ts": 1799938748,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843139",
   "status": "진행중"
  },
@@ -27474,7 +27474,7 @@
   "experience": "경력무관",
   "salary": "",
   "deadline": "2027-01-13",
-  "deadline_ts": 1799852344,
+  "deadline_ts": 1799852348,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836463",
   "status": "진행중"
  },
@@ -27491,7 +27491,7 @@
   "experience": "경력3년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-14",
-  "deadline_ts": 1799938744,
+  "deadline_ts": 1799938748,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55841916",
   "status": "진행중"
  },
@@ -27508,7 +27508,7 @@
   "experience": "경력 5~15년",
   "salary": "면접 후 결정",
   "deadline": "2027-01-14",
-  "deadline_ts": 1799938744,
+  "deadline_ts": 1799938748,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55841361",
   "status": "진행중"
  },
@@ -27525,7 +27525,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-02-13",
-  "deadline_ts": 1802530744,
+  "deadline_ts": 1802530748,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55840751",
   "status": "진행중"
  },
@@ -27542,7 +27542,7 @@
   "experience": "신입",
   "salary": "면접 후 결정",
   "deadline": "2027-01-13",
-  "deadline_ts": 1799852344,
+  "deadline_ts": 1799852348,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55837235",
   "status": "진행중"
  },
@@ -27559,7 +27559,7 @@
   "experience": "경력무관",
   "salary": "3,000 만원",
   "deadline": "2027-01-13",
-  "deadline_ts": 1799852344,
+  "deadline_ts": 1799852348,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55837128",
   "status": "진행중"
  },
@@ -27576,7 +27576,7 @@
   "experience": "경력1년↑",
   "salary": "면접 후 결정",
   "deadline": "2026-12-28",
-  "deadline_ts": 1798469944,
+  "deadline_ts": 1798469948,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836468",
   "status": "진행중"
  },
@@ -27593,7 +27593,7 @@
   "experience": "경력무관",
   "salary": "",
   "deadline": "2027-01-13",
-  "deadline_ts": 1799852344,
+  "deadline_ts": 1799852348,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836259",
   "status": "진행중"
  },
@@ -27610,7 +27610,7 @@
   "experience": "경력무관",
   "salary": "2,760 만원",
   "deadline": "2027-02-12",
-  "deadline_ts": 1802444344,
+  "deadline_ts": 1802444348,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835609",
   "status": "진행중"
  },
@@ -27644,7 +27644,7 @@
   "experience": "경력1년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-01-13",
-  "deadline_ts": 1799852344,
+  "deadline_ts": 1799852348,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55834100",
   "status": "진행중"
  },
@@ -27653,15 +27653,15 @@
   "page_salary": "3,200 만원",
   "first_seen": "2026-12-15",
   "reminded": false,
-  "score": -1,
-  "why": "ERP+1, 경리-2",
+  "score": 2,
+  "why": "원가+3, ERP+1, 경리-2",
   "company": "(주)티에스라이팅",
-  "title": "[(주)티에스라이팅]영업지원 신입사원 모집",
+  "title": "[(주)티에스라이팅]영업지원 사무 신입사원 모집(남녀지원가능)",
   "location": "부산 강서구",
   "experience": "경력무관",
   "salary": "3,200 만원",
   "deadline": "2027-01-13",
-  "deadline_ts": 1799852344,
+  "deadline_ts": 1799852348,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55834024",
   "status": "진행중"
  },
@@ -27678,7 +27678,7 @@
   "experience": "경력3년↑",
   "salary": "",
   "deadline": "2027-01-14",
-  "deadline_ts": 1799938754,
+  "deadline_ts": 1799938759,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55847125",
   "status": "진행중"
  },
@@ -27695,7 +27695,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-14",
-  "deadline_ts": 1799938754,
+  "deadline_ts": 1799938759,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55844682",
   "status": "진행중"
  },
@@ -27712,7 +27712,7 @@
   "experience": "신입·경력",
   "salary": "",
   "deadline": "2027-01-14",
-  "deadline_ts": 1799938754,
+  "deadline_ts": 1799938759,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55844208",
   "status": "진행중"
  },
@@ -27729,7 +27729,7 @@
   "experience": "경력 1~3년",
   "salary": "2,760 만원",
   "deadline": "2027-01-14",
-  "deadline_ts": 1799938754,
+  "deadline_ts": 1799938759,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55842926",
   "status": "진행중"
  },
@@ -27746,7 +27746,7 @@
   "experience": "신입·경력",
   "salary": "면접 후 결정",
   "deadline": "2027-02-13",
-  "deadline_ts": 1802530754,
+  "deadline_ts": 1802530759,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55840847",
   "status": "진행중"
  },
@@ -27763,7 +27763,7 @@
   "experience": "경력무관",
   "salary": "면접 후 결정",
   "deadline": "2027-01-14",
-  "deadline_ts": 1799938754,
+  "deadline_ts": 1799938759,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55840641",
   "status": "진행중"
  },
@@ -27797,7 +27797,7 @@
   "experience": "경력무관",
   "salary": "3,000 만원",
   "deadline": "2027-01-14",
-  "deadline_ts": 1799938754,
+  "deadline_ts": 1799938759,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55845987",
   "status": "진행중"
  },
@@ -27831,7 +27831,7 @@
   "experience": "신입·경력",
   "salary": "면접 후 결정",
   "deadline": "2027-03-14",
-  "deadline_ts": 1805036357,
+  "deadline_ts": 1805036363,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55834966",
   "status": "진행중"
  },
@@ -27848,7 +27848,7 @@
   "experience": "경력2년↑",
   "salary": "면접 후 결정",
   "deadline": "2027-02-13",
-  "deadline_ts": 1802530757,
+  "deadline_ts": 1802530763,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55845150",
   "status": "진행중"
  },
@@ -27865,7 +27865,7 @@
   "experience": "신입·경력",
   "salary": "",
   "deadline": "2027-01-14",
-  "deadline_ts": 1799938757,
+  "deadline_ts": 1799938763,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55842884",
   "status": "진행중"
  },
@@ -27882,7 +27882,7 @@
   "experience": "경력1년↑",
   "salary": "2,880 만원",
   "deadline": "2026-12-28",
-  "deadline_ts": 1798469957,
+  "deadline_ts": 1798469963,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55837906",
   "status": "진행중"
  },
@@ -27899,7 +27899,7 @@
   "experience": "경력무관",
   "salary": "",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729157,
+  "deadline_ts": 1798729163,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55837866",
   "status": "진행중"
  },
@@ -27933,7 +27933,7 @@
   "experience": "경력1년↑",
   "salary": "2,800 만원",
   "deadline": "2026-12-28",
-  "deadline_ts": 1798469963,
+  "deadline_ts": 1798469969,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55837988",
   "status": "진행중"
  },
@@ -27984,7 +27984,7 @@
   "experience": "경력1년↑",
   "salary": "3,000 만원",
   "deadline": "2027-01-17",
-  "deadline_ts": 1800197957,
+  "deadline_ts": 1800197963,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55849329",
   "status": "진행중"
  },
@@ -28001,7 +28001,7 @@
   "experience": "경력3년↑",
   "salary": "3,000 만원",
   "deadline": "2026-12-24",
-  "deadline_ts": 1798124357,
+  "deadline_ts": 1798124363,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55849293",
   "status": "진행중"
  },
@@ -28052,7 +28052,7 @@
   "experience": "경력1년↑",
   "salary": "2,760 만원",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729160,
+  "deadline_ts": 1798729166,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55849516",
   "status": "진행중"
  },
@@ -28069,7 +28069,7 @@
   "experience": "경력무관",
   "salary": "2,760 만원",
   "deadline": "2026-12-30",
-  "deadline_ts": 1798642760,
+  "deadline_ts": 1798642766,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55849513",
   "status": "진행중"
  },
@@ -28086,7 +28086,7 @@
   "experience": "경력1년↑",
   "salary": "3,360 만원",
   "deadline": "2026-12-31",
-  "deadline_ts": 1798729160,
+  "deadline_ts": 1798729166,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55849503",
   "status": "진행중"
  },
@@ -28120,7 +28120,7 @@
   "experience": "경력무관",
   "salary": "2,800 만원",
   "deadline": "2026-12-29",
-  "deadline_ts": 1798556363,
+  "deadline_ts": 1798556369,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55849446",
   "status": "진행중"
  },
@@ -28139,6 +28139,584 @@
   "deadline": "채용시",
   "deadline_ts": 0,
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55849417",
+  "status": "진행중"
+ },
+ "55860300": {
+  "body_words": "결산 외부감사 차장",
+  "page_salary": "면접 후 결정",
+  "first_seen": "2026-12-17",
+  "reminded": false,
+  "score": 9,
+  "why": "결산+2, 제조업+2, 외부감사+1, 직급+2, 경력10년↑+2",
+  "company": "(주)백그라운드",
+  "title": "#[유명 소비재 기업] 재무 회계 차장급",
+  "location": "부산 해운대구",
+  "experience": "경력10년↑",
+  "salary": "면접 후 결정",
+  "deadline": "2026-12-31",
+  "deadline_ts": 1798729148,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55860300",
+  "status": "진행중"
+ },
+ "55859910": {
+  "body_words": "결산 외부감사 부가세",
+  "page_salary": "면접 후 결정",
+  "first_seen": "2026-12-17",
+  "reminded": false,
+  "score": 4,
+  "why": "결산+2, 외부감사+1, 부가세·급여+1",
+  "company": "(주)백그라운드",
+  "title": "#[유명 소비재 기업] 회계·결산",
+  "location": "부산 해운대구",
+  "experience": "경력 5~8년",
+  "salary": "면접 후 결정",
+  "deadline": "2026-12-31",
+  "deadline_ts": 1798729148,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55859910",
+  "status": "진행중"
+ },
+ "55858258": {
+  "body_words": "",
+  "page_salary": "",
+  "first_seen": "2026-12-17",
+  "reminded": false,
+  "score": -4,
+  "why": "경리-2, 저연차-2",
+  "company": "부산연산지역주택조합",
+  "title": "조합 경력직원 채용/경력 필수/모든 내용 확인 후 지원바랍니다",
+  "location": "부산 수영구",
+  "experience": "경력1년↑",
+  "salary": "",
+  "deadline": "2027-01-15",
+  "deadline_ts": 1800025148,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55858258",
+  "status": "진행중"
+ },
+ "55857514": {
+  "body_words": "부가세 차장",
+  "page_salary": "면접 후 결정",
+  "first_seen": "2026-12-17",
+  "reminded": false,
+  "score": 1,
+  "why": "부가세·급여+1, 직급+2, 저연차-2",
+  "company": "일광개발(주)",
+  "title": "베이사이드골프클럽 경영지원팀 회계 경력직",
+  "location": "부산 기장군",
+  "experience": "경력 1~4년",
+  "salary": "면접 후 결정",
+  "deadline": "2027-01-15",
+  "deadline_ts": 1800025148,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55857514",
+  "status": "진행중"
+ },
+ "55856973": {
+  "body_words": "더존 차장",
+  "page_salary": "면접 후 결정",
+  "first_seen": "2026-12-17",
+  "reminded": false,
+  "score": 3,
+  "why": "ERP+1, 직급+2",
+  "company": "(주)담아페이먼츠",
+  "title": "담아페이먼츠) 경영지원부(재무/회계) 정직원 모집",
+  "location": "부산 해운대구",
+  "experience": "신입·경력",
+  "salary": "면접 후 결정",
+  "deadline": "2027-01-15",
+  "deadline_ts": 1800025148,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55856973",
+  "status": "진행중"
+ },
+ "55856589": {
+  "body_words": "",
+  "page_salary": "면접 후 결정",
+  "first_seen": "2026-12-17",
+  "reminded": false,
+  "score": -4,
+  "why": "경리-2, 저연차-2",
+  "company": "하모니건설(주)",
+  "title": "하모니건설(주) 경리부 경력직 채용 공고(주임급)",
+  "location": "부산 해운대구",
+  "experience": "경력2년↑",
+  "salary": "면접 후 결정",
+  "deadline": "2026-12-31",
+  "deadline_ts": 1798729148,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55856589",
+  "status": "진행중"
+ },
+ "55856383": {
+  "body_words": "",
+  "page_salary": "면접 후 결정",
+  "first_seen": "2026-12-17",
+  "reminded": false,
+  "score": -1,
+  "why": "ERP+1, 경리-2",
+  "company": "(주)엘씨씨",
+  "title": "주식회사 엘씨씨 2026 정규직, 계약직 채용 [ 사무관리 ]",
+  "location": "부산 해운대구",
+  "experience": "경력무관",
+  "salary": "면접 후 결정",
+  "deadline": "2027-01-15",
+  "deadline_ts": 1800025148,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55856383",
+  "status": "진행중"
+ },
+ "55854827": {
+  "body_words": "",
+  "page_salary": "면접 후 결정",
+  "first_seen": "2026-12-17",
+  "reminded": false,
+  "score": 5,
+  "why": "결산+2, 부가세·급여+1, 경력10년↑+2",
+  "company": "진안(주)",
+  "title": "진안(주) 재무회계 경력직 채용",
+  "location": "부산 강서구",
+  "experience": "경력10년↑",
+  "salary": "면접 후 결정",
+  "deadline": "채용시",
+  "deadline_ts": 0,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55854827",
+  "status": "진행중"
+ },
+ "55854434": {
+  "body_words": "",
+  "page_salary": "",
+  "first_seen": "2026-12-17",
+  "reminded": false,
+  "score": -2,
+  "why": "경리-2",
+  "company": "센텀1구역 재개발정비사업조합설립추진위원회",
+  "title": "센텀1구역 재개발정비사업조합설립추진위원회 사무직원 채용",
+  "location": "부산 해운대구",
+  "experience": "경력무관",
+  "salary": "",
+  "deadline": "2027-01-03",
+  "deadline_ts": 1798988348,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55854434",
+  "status": "진행중"
+ },
+ "55854426": {
+  "body_words": "원가 부가세 4대보험 이카운트",
+  "page_salary": "3,300 만원",
+  "first_seen": "2026-12-17",
+  "reminded": false,
+  "score": 3,
+  "why": "원가+3, 부가세·급여+1, ERP+1, 경리-2",
+  "company": "씨에스에프(주)",
+  "title": "씨에스에프(주) 경영지원팀 총무·경리 신입 및 경력 채용 공고",
+  "location": "부산 동래구",
+  "experience": "신입·경력",
+  "salary": "3,300 만원",
+  "deadline": "2026-12-28",
+  "deadline_ts": 1798469948,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55854426",
+  "status": "진행중"
+ },
+ "55853119": {
+  "body_words": "선박 차장",
+  "page_salary": "4,000 만원",
+  "first_seen": "2026-12-17",
+  "reminded": false,
+  "score": 0,
+  "why": "조선·기계+2, 직급+2, 경리-2, 저연차-2",
+  "company": "(주)월드씨포트엔지니어링",
+  "title": "러시아 선박 수리 통역 및 서류번역 업무 가능자 모집합니다.",
+  "location": "부산 영도구",
+  "experience": "경력1년↑",
+  "salary": "4,000 만원",
+  "deadline": "2027-01-15",
+  "deadline_ts": 1800025148,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55853119",
+  "status": "진행중"
+ },
+ "55852702": {
+  "body_words": "제조",
+  "page_salary": "3,200 만원",
+  "first_seen": "2026-12-17",
+  "reminded": false,
+  "score": 0,
+  "why": "제조업+2, 경리-2",
+  "company": "(주)세정엠티엘",
+  "title": "(주)세정엠티엘에서 경리업무 및 간단 CAD 담당자를 찾고 있어요",
+  "location": "부산 강서구",
+  "experience": "경력무관",
+  "salary": "3,200 만원",
+  "deadline": "2026-12-30",
+  "deadline_ts": 1798642748,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55852702",
+  "status": "진행중"
+ },
+ "55847151": {
+  "body_words": "",
+  "page_salary": "면접 후 결정",
+  "first_seen": "2026-12-17",
+  "reminded": false,
+  "score": -1,
+  "why": "부가세·급여+1, 저연차-2",
+  "company": "(주)휴넥트",
+  "title": "[급여/회계 담당 경력직] 휴넥트 본사 관리직 모집",
+  "location": "부산전체 , 동래구 , 연제구",
+  "experience": "경력 1~4년",
+  "salary": "면접 후 결정",
+  "deadline": "2027-01-15",
+  "deadline_ts": 1800025148,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55847151",
+  "status": "진행중"
+ },
+ "55829889": {
+  "body_words": "",
+  "page_salary": "3,300 만원",
+  "first_seen": "2026-12-17",
+  "reminded": false,
+  "score": -2,
+  "why": "경리-2",
+  "company": "길종합물류운송(주)",
+  "title": "컨테이너 운송사 경리 경력자 모집",
+  "location": "부산 남구",
+  "experience": "경력3년↑",
+  "salary": "3,300 만원",
+  "deadline": "2026-12-29",
+  "deadline_ts": 1798556348,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829889",
+  "status": "진행중"
+ },
+ "55859259": {
+  "body_words": "제조 erp 이카운트",
+  "page_salary": "면접 후 결정",
+  "first_seen": "2026-12-17",
+  "reminded": false,
+  "score": 3,
+  "why": "제조업+2, 조선·기계+2, ERP+1, 경리-2",
+  "company": "(주)씨제이에스",
+  "title": "(주)씨제이에스 반도체부품 제조업 사무보조 채용 공고",
+  "location": "경남 김해시",
+  "experience": "신입·경력",
+  "salary": "면접 후 결정",
+  "deadline": "2027-01-15",
+  "deadline_ts": 1800025156,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55859259",
+  "status": "진행중"
+ },
+ "55857337": {
+  "body_words": "결산 제조 4대보험 erp 이카운트",
+  "page_salary": "3,100 만원",
+  "first_seen": "2026-12-17",
+  "reminded": false,
+  "score": 6,
+  "why": "결산+2, 제조업+2, 부가세·급여+1, ERP+1",
+  "company": "(주)한텍",
+  "title": "[한텍] 회계총무 담당자 채용 (제조업 / 경력우대)",
+  "location": "경남 김해시",
+  "experience": "경력무관",
+  "salary": "3,100 만원",
+  "deadline": "2027-01-31",
+  "deadline_ts": 1801407559,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55857337",
+  "status": "진행중"
+ },
+ "55854676": {
+  "body_words": "erp",
+  "page_salary": "3,000 만원",
+  "first_seen": "2026-12-17",
+  "reminded": false,
+  "score": -1,
+  "why": "ERP+1, 경리-2",
+  "company": "(주)에스씨엘김해",
+  "title": "[에스씨엘김해] 회계,세무,재무(경리/계산서 발행외 )채용",
+  "location": "경남 김해시",
+  "experience": "경력무관",
+  "salary": "3,000 만원",
+  "deadline": "2026-12-30",
+  "deadline_ts": 1798642759,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55854676",
+  "status": "진행중"
+ },
+ "55852581": {
+  "body_words": "원가 차장",
+  "page_salary": "4,400 만원",
+  "first_seen": "2026-12-17",
+  "reminded": false,
+  "score": 5,
+  "why": "원가+3, 조선·기계+2, 직급+2, 저연차-2",
+  "company": "(주)뉴텍웰니스",
+  "title": "[자차소유자] A/S접수(CS) 사무원 2명",
+  "location": "경남 김해시",
+  "experience": "경력2년↑",
+  "salary": "4,400 만원",
+  "deadline": "채용시",
+  "deadline_ts": 0,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55852581",
+  "status": "진행중"
+ },
+ "55858415": {
+  "body_words": "4대보험 더존",
+  "page_salary": "면접 후 결정",
+  "first_seen": "2026-12-17",
+  "reminded": false,
+  "score": 0,
+  "why": "부가세·급여+1, ERP+1, 경리-2",
+  "company": "계림F&C",
+  "title": "2026년 오꾸닭 총무관리팀 채용",
+  "location": "부산 강서구",
+  "experience": "신입·경력",
+  "salary": "면접 후 결정",
+  "deadline": "2026-12-21",
+  "deadline_ts": 1797865159,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55858415",
+  "status": "진행중"
+ },
+ "55859011": {
+  "body_words": "결산 부가세 4대보험 차장",
+  "page_salary": "면접 후 결정",
+  "first_seen": "2026-12-17",
+  "reminded": false,
+  "score": 3,
+  "why": "결산+2, 부가세·급여+1, 직급+2, 경리-2",
+  "company": "(주)엔제이",
+  "title": "수입식품회사 회계/인사 담당 직원 채용",
+  "location": "경남 양산시",
+  "experience": "경력",
+  "salary": "면접 후 결정",
+  "deadline": "채용시",
+  "deadline_ts": 0,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55859011",
+  "status": "진행중"
+ },
+ "55858564": {
+  "body_words": "결산",
+  "page_salary": "",
+  "first_seen": "2026-12-17",
+  "reminded": false,
+  "score": 0,
+  "why": "결산+2, 경리-2",
+  "company": "(주)해승운수",
+  "title": "(주)해승운수에서 경리사원을 찾고 있어요",
+  "location": "경남 양산시",
+  "experience": "경력5년↑",
+  "salary": "",
+  "deadline": "2027-02-14",
+  "deadline_ts": 1802617159,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55858564",
+  "status": "진행중"
+ },
+ "55856867": {
+  "body_words": "",
+  "page_salary": "3,200 만원",
+  "first_seen": "2026-12-17",
+  "reminded": false,
+  "score": -2,
+  "why": "경리-2",
+  "company": "주식회사 오핀스홀딩스",
+  "title": "[오핀스금융 ] 지점 신규 오픈 사세확장으로 인한 사무직 채용",
+  "location": "부산전체 , 경남 양산시",
+  "experience": "경력무관",
+  "salary": "3,200 만원",
+  "deadline": "2027-01-15",
+  "deadline_ts": 1800025159,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55856867",
+  "status": "진행중"
+ },
+ "55856183": {
+  "body_words": "결산",
+  "page_salary": "면접 후 결정",
+  "first_seen": "2026-12-17",
+  "reminded": false,
+  "score": 2,
+  "why": "결산+2",
+  "company": "(주)아르게스마린",
+  "title": "(주)아르게스마린 경영지원부 신입/경력 채용 공고",
+  "location": "경남 양산시",
+  "experience": "경력무관",
+  "salary": "면접 후 결정",
+  "deadline": "2027-01-15",
+  "deadline_ts": 1800025159,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55856183",
+  "status": "진행중"
+ },
+ "55853081": {
+  "body_words": "",
+  "page_salary": "면접 후 결정",
+  "first_seen": "2026-12-17",
+  "reminded": false,
+  "score": -2,
+  "why": "조선·기계+2, 경리-2, 저연차-2",
+  "company": "(주)화신정밀",
+  "title": "사무보조 및 경리 채용",
+  "location": "경남 창원시",
+  "experience": "경력1년↑",
+  "salary": "면접 후 결정",
+  "deadline": "2027-02-14",
+  "deadline_ts": 1802617159,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55853081",
+  "status": "진행중"
+ },
+ "55860900": {
+  "body_words": "결산 조선 기자재 부가세 급여계산",
+  "page_salary": "4,000 만원",
+  "first_seen": "2026-12-17",
+  "reminded": false,
+  "score": 5,
+  "why": "결산+2, 제조업+2, 조선·기계+2, 부가세·급여+1, 경리-2",
+  "company": "(주)광림마린테크",
+  "title": "조선기자재 제조업(관리팀) 경리사무 경력직 모집합니다.",
+  "location": "부산 강서구",
+  "experience": "경력3년↑",
+  "salary": "4,000 만원",
+  "deadline": "채용시",
+  "deadline_ts": 0,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55860900",
+  "status": "진행중"
+ },
+ "55860842": {
+  "body_words": "",
+  "page_salary": "3,000 만원",
+  "first_seen": "2026-12-17",
+  "reminded": false,
+  "score": -2,
+  "why": "조선·기계+2, 경리-2, 저연차-2",
+  "company": "주식회사 세정엠티엘",
+  "title": "경리사무원 및 간단 캐드 정규직 채용",
+  "location": "부산 강서구",
+  "experience": "경력1년↑",
+  "salary": "3,000 만원",
+  "deadline": "2026-12-30",
+  "deadline_ts": 1798642763,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55860842",
+  "status": "진행중"
+ },
+ "55861071": {
+  "body_words": "결산 제조 급여계산 4대보험 erp 이카운트",
+  "page_salary": "3,100 만원",
+  "first_seen": "2026-12-17",
+  "reminded": false,
+  "score": 8,
+  "why": "결산+2, 제조업+2, 조선·기계+2, 부가세·급여+1, ERP+1",
+  "company": "(주)한텍",
+  "title": "사무직 채용공고",
+  "location": "경남 김해시",
+  "experience": "경력3년↑",
+  "salary": "3,100 만원",
+  "deadline": "2027-01-31",
+  "deadline_ts": 1801407566,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55861071",
+  "status": "진행중"
+ },
+ "55861059": {
+  "body_words": "",
+  "page_salary": "3,000 만원",
+  "first_seen": "2026-12-17",
+  "reminded": false,
+  "score": -4,
+  "why": "경리-2, 저연차-2",
+  "company": "주식회사 발해축산",
+  "title": "경리 보조 및 AI활용 능숙자, 자사몰 홍보,광고 능숙자 모집합니다.",
+  "location": "경남 김해시",
+  "experience": "경력1년↑",
+  "salary": "3,000 만원",
+  "deadline": "채용시",
+  "deadline_ts": 0,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55861059",
+  "status": "진행중"
+ },
+ "55860820": {
+  "body_words": "결산 급여업무",
+  "page_salary": "3,600 만원",
+  "first_seen": "2026-12-17",
+  "reminded": false,
+  "score": 1,
+  "why": "결산+2, 부가세·급여+1, 경리-2",
+  "company": "（주）다음앤",
+  "title": "경리담당 경력직원 채용 합니다.",
+  "location": "경남 양산시",
+  "experience": "경력3년↑",
+  "salary": "3,600 만원",
+  "deadline": "채용시",
+  "deadline_ts": 0,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55860820",
+  "status": "진행중"
+ },
+ "55860930": {
+  "body_words": "더존",
+  "page_salary": "3,200 만원",
+  "first_seen": "2026-12-17",
+  "reminded": false,
+  "score": -1,
+  "why": "제조업+2, ERP+1, 경리-2, 저연차-2",
+  "company": "주식회사젠탑(GENTOP)",
+  "title": "건설제조회계/경리/총무(더존필수) 사무원 모집",
+  "location": "경남 창원시 마산회원구",
+  "experience": "경력2년↑",
+  "salary": "3,200 만원",
+  "deadline": "2026-12-30",
+  "deadline_ts": 1798642769,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55860930",
+  "status": "진행중"
+ },
+ "55860922": {
+  "body_words": "더존",
+  "page_salary": "3,200 만원",
+  "first_seen": "2026-12-17",
+  "reminded": false,
+  "score": -1,
+  "why": "제조업+2, ERP+1, 경리-2, 저연차-2",
+  "company": "위팩트(WIFECT)",
+  "title": "건설제조회계/경리/총무(더존필수) 사무원 모집",
+  "location": "경남 창원시 마산회원구",
+  "experience": "경력2년↑",
+  "salary": "3,200 만원",
+  "deadline": "2026-12-30",
+  "deadline_ts": 1798642769,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55860922",
+  "status": "진행중"
+ },
+ "55861945": {
+  "body_words": "",
+  "page_salary": "2,588만원 (면접 후 협의)",
+  "first_seen": "2026-12-17",
+  "reminded": false,
+  "score": -2,
+  "why": "경리-2",
+  "company": "주식회사 우리감리단",
+  "title": "경리 업무 및 단순 사무 보조",
+  "location": "경남 창원시 성산구",
+  "experience": "경력무관",
+  "salary": "2,588만원 (면접 후 협의)",
+  "deadline": "채용시",
+  "deadline_ts": 0,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55861945",
+  "status": "진행중"
+ },
+ "55860977": {
+  "body_words": "",
+  "page_salary": "2,700 만원",
+  "first_seen": "2026-12-17",
+  "reminded": false,
+  "score": 0,
+  "why": "조선·기계+2, 저연차-2",
+  "company": "(주)화신정밀",
+  "title": "사무보조원 구인",
+  "location": "경남 창원시 성산구",
+  "experience": "경력1년↑",
+  "salary": "2,700 만원",
+  "deadline": "채용시",
+  "deadline_ts": 0,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55860977",
+  "status": "진행중"
+ },
+ "55860976": {
+  "body_words": "",
+  "page_salary": "2,588만원 (면접 후 협의)",
+  "first_seen": "2026-12-17",
+  "reminded": false,
+  "score": 0,
+  "why": "조선·기계+2, 저연차-2",
+  "company": "(주)화신정밀",
+  "title": "전산관리 사무원",
+  "location": "경남 창원시 성산구",
+  "experience": "신입",
+  "salary": "2,588만원 (면접 후 협의)",
+  "deadline": "채용시",
+  "deadline_ts": 0,
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55860976",
   "status": "진행중"
  }
 }
