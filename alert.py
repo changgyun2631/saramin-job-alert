@@ -305,7 +305,9 @@ def send_mail(text, attach=True):
                 stage = "전송"
                 s.send_message(msg)
             return
-        except (smtplib.SMTPServerDisconnected, OSError) as e:  # 로그인 거부 등 다른 오류는 재시도해도 소용없어 바로 올린다
+        except smtplib.SMTPAuthenticationError:  # 비밀번호 거부(535)는 재시도해도 소용없어 바로 올린다 (SMTPException이 OSError의 하위라 먼저 걸러야 함)
+            raise
+        except (smtplib.SMTPServerDisconnected, OSError) as e:
             errs.append(f"{port}/{stage}:{type(e).__name__}")
             time.sleep(5 * i)
     raise smtplib.SMTPException("재시도 모두 실패 " + ", ".join(errs))
