@@ -54,6 +54,8 @@ COLS = [("상태", 8), ("점수", 7), ("회사명", 24), ("공고 제목", 54), 
 CENTER = {1, 2, 8, 9, 10}  # 가운데 정렬할 열 번호
 HTTP = requests.Session()  # 사람인 접속이 가끔 끊김 → 재시도 (대기 0·20·40·80·160초)
 HTTP.mount("https://", HTTPAdapter(max_retries=Retry(total=5, backoff_factor=10, status_forcelist=(429, 500, 502, 503, 504))))
+LIST_HTTP = requests.Session()  # 검색 화면은 12/17에 가끔 404를 돌려줌 → 404도 재시도 (상세 페이지는 마감 공고가 404라 제외)
+LIST_HTTP.mount("https://", HTTPAdapter(max_retries=Retry(total=5, backoff_factor=10, status_forcelist=(404, 429, 500, 502, 503, 504))))
 TIERS = [(8, "C6EFCE", "006100"), (4, "E2EFDA", "375623"), (1, "FFF2CC", "7F6000")]  # (최소 점수, 배경, 글자)
 
 
@@ -81,7 +83,7 @@ def fetch_web():
     # ponytail: 화면 구조가 바뀌면 깨짐 → API 키 받으면 SARAMIN_KEY 등록으로 자동 전환
     jobs = {}
     for page in range(1, 21):
-        r = HTTP.get(WEB, headers=UA, timeout=30, params={
+        r = LIST_HTTP.get(WEB, headers=UA, timeout=30, params={
             "searchType": "search", "searchword": "", "loc_cd": WEB_LOCS, "cat_mcls": "3",
             "job_type": "1", "recruitPageCount": "100", "recruitPage": page})
         r.raise_for_status()
@@ -287,9 +289,24 @@ def send_mail(text, attach=True):
     msg.add_alternative(f'<div style="font:14px/1.6 sans-serif">{text.replace(chr(10), "<br>")}</div>', subtype="html")
     if attach:
         msg.add_attachment(XLSX.read_bytes(), maintype="application", subtype="vnd.openxmlformats-officedocument.spreadsheetml.sheet", filename=XLSX.name)
-    with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30) as s:
-        s.login(user, pw.replace(" ", ""))  # 구글 앱 비밀번호는 'abcd efgh ...'로 보여 공백째 붙여넣기 쉽다
-        s.send_message(msg)
+    errs = []  # GitHub 서버에서 465가 가끔 끊김(SMTPServerDisconnected) → 465·587을 번갈아 두 바퀴, 실패 단계도 기록
+    for i, port in enumerate((465, 587, 465, 587)):
+        stage = "접속"
+        try:
+            with (smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30) if port == 465
+                  else smtplib.SMTP("smtp.gmail.com", 587, timeout=30)) as s:
+                if port == 587:
+                    stage = "STARTTLS"
+                    s.starttls()
+                stage = "로그인"
+                s.login(user, pw.replace(" ", ""))  # 구글 앱 비밀번호는 'abcd efgh ...'로 보여 공백째 붙여넣기 쉽다
+                stage = "전송"
+                s.send_message(msg)
+            return
+        except (smtplib.SMTPServerDisconnected, OSError) as e:  # 로그인 거부 등 다른 오류는 재시도해도 소용없어 바로 올린다
+            errs.append(f"{port}/{stage}:{type(e).__name__}")
+            time.sleep(5 * i)
+    raise smtplib.SMTPException("재시도 모두 실패 " + ", ".join(errs))
 
 
 def send(text, attach=True):

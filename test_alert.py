@@ -88,6 +88,25 @@ def demo():
     m = FakeSMTP.sent[0]
     assert m["From"] == "me@gmail.com" and m["To"] == "you@naver.com" and m["Subject"] == "사람인 회계 공고 11/05"
     assert [p.get_filename() for p in m.iter_attachments()] == ["jobs.xlsx"]
+    # 465가 끊기면 587(STARTTLS)로 다시 시도해 보낸다
+    alert.time.sleep = lambda s: None
+    class Fake587(FakeSMTP):
+        def __init__(self, host, port, timeout): assert (host, port) == ("smtp.gmail.com", 587)
+        def starttls(self): pass
+    alert.smtplib.SMTP = Fake587
+    real_ssl, FakeSMTP.sent = alert.smtplib.SMTP_SSL, []
+    def dropped(*a, **k): raise alert.smtplib.SMTPServerDisconnected("Connection unexpectedly closed")
+    alert.smtplib.SMTP_SSL = dropped
+    alert.send_mail("<b>사람인 회계 공고 11/05</b>\n신규 0건")
+    assert len(FakeSMTP.sent) == 1
+    # 465·587 모두 끊기면 실패 단계를 적어 올린다
+    alert.smtplib.SMTP = dropped
+    try:
+        alert.send_mail("x")
+        raise AssertionError("실패해야 함")
+    except alert.smtplib.SMTPException as e:
+        assert "465/접속:SMTPServerDisconnected" in str(e) and "587/접속" in str(e), e
+    alert.smtplib.SMTP_SSL = real_ssl
     # 메일 로그인 실패여도 실행은 끝까지 가고(본 공고 저장), 텔레그램으로 알린다
     FakeSMTP.login = lambda self, u, p: (_ for _ in ()).throw(alert.smtplib.SMTPAuthenticationError(535, b"bad"))
     sent.clear()
