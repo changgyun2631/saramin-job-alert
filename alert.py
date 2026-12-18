@@ -299,6 +299,8 @@ def send_mail(text, attach=True):
                     stage = "STARTTLS"
                     s.starttls()
                 stage = "로그인"
+                s.ehlo()
+                s.esmtp_features["auth"] = "PLAIN"  # 기본 로그인은 PLAIN이 535로 거부되면 LOGIN을 또 시도하고 Gmail이 연결을 끊어 진짜 오류(535)가 가려진다
                 s.login(user, pw.replace(" ", ""))  # 구글 앱 비밀번호는 'abcd efgh ...'로 보여 공백째 붙여넣기 쉽다
                 stage = "전송"
                 s.send_message(msg)

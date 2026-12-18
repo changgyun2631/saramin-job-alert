@@ -78,6 +78,8 @@ def demo():
         def __init__(self, host, port, timeout): assert (host, port) == ("smtp.gmail.com", 465)
         def __enter__(self): return self
         def __exit__(self, *a): pass
+        esmtp_features = {}
+        def ehlo(self): pass
         def login(self, u, p): assert (u, p) == ("me@gmail.com", "apppw")  # 공백 제거 확인
         def send_message(self, m): FakeSMTP.sent.append(m)
     alert.smtplib.SMTP_SSL = FakeSMTP
