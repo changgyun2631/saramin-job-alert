@@ -37,6 +37,7 @@ ITEM = """<div class="item_recruit" value="99"><h2 class="job_tit"><a title="원
 
 
 def demo():
+    real_send = alert.send  # 아래에서 alert.send를 가짜로 바꾸므로 진짜를 보관
     it = alert.BeautifulSoup(ITEM, "html.parser").div
     j = alert.parse_item(it, today=alert.datetime(2026, 12, 20, tzinfo=alert.KST))
     assert j["company"]["detail"]["name"] == "(주)가나" and j["position"]["location"]["name"] == "경남 김해시", j
@@ -72,6 +73,30 @@ def demo():
     alert.main()
     assert "마감임박 1건" in sent[1] and "오늘 신규 없음" in sent[2], sent[1:]
     assert alert.XLSX.exists() and "원가회계·연결결산 과장" in alert.HTML.read_text("utf-8")
+    # 메시지: 신규·마감 각 25건에 긴 회사명·제목이어도 목록은 20줄씩, 태그 뺀 글자 수는 텔레그램 한도 4096 이하
+    now = alert.datetime.now(alert.KST)
+    rows = [{"score": 10 + i, "company": "&" * 50, "title": "<" * 60, "url": "https://x.kr/?a=1&b=2", "deadline": "2026-12-31"} for i in range(25)]
+    text = alert.message(rows, rows, now)
+    plain = alert.html.unescape(alert.re.sub(r"<[^>]+>", "", text))
+    items = [x for x in text.split("\n") if x.startswith("[")]
+    assert "신규 상위 20" in text and len(items) == 40 and len(plain) <= 4096, (len(items), len(plain))
+    assert items[0].startswith("[34]") and items[19].startswith("[15]"), (items[0], items[19])  # 점수 높은 20건만
+    print("최대 길이 글자 수:", len(plain))
+    # 텔레그램: 진짜 send()가 xlsx → html 순서로 첨부하고, attach=False면 첨부 없음
+    posts, real_post = [], alert.requests.post
+    class OK:
+        def raise_for_status(self): pass
+    alert.requests.post = lambda url, **kw: posts.append((url.rsplit("/", 1)[1], kw.get("files", {}).get("document", [None])[0])) or OK()
+    os.environ.update(TELEGRAM_TOKEN="tok", TELEGRAM_CHAT_ID="1")
+    try:
+        real_send("hi")
+        assert posts == [("sendMessage", None), ("sendDocument", "jobs.xlsx"), ("sendDocument", "jobs.html")], posts
+        posts.clear()
+        real_send("hi", attach=False)
+        assert posts == [("sendMessage", None)], posts
+    finally:
+        alert.requests.post = real_post
+        os.environ.pop("TELEGRAM_TOKEN"), os.environ.pop("TELEGRAM_CHAT_ID", None)
     # 메일: Secret 없으면 건너뛰고, 있으면 Gmail로 보내 받는 주소에 xlsx 첨부로 전달한다
     class FakeSMTP:
         sent = []

@@ -137,6 +137,7 @@ function card(r) {
   const meta = el("div", "meta");
   for (const v of [r.l, r.e, r.m]) if (v) meta.append(el("span", null, v));
   meta.append(el("span", "due" + (urgent(r.dd) ? " urgent" : ""), r.dd === "-" ? r.d : `${r.d} · ${r.dd}`));
+  if (r.f) meta.append(el("span", null, `발견 ${r.f}`));
   const tags = el("div", "tags");
   for (const w of r.w ? r.w.split(", ") : []) tags.append(el("span", "tag" + (w.includes("-") ? " neg" : ""), w.replace(/([+-]\d+)$/, " $1")));
   body.append(top, t, meta, tags);

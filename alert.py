@@ -255,14 +255,14 @@ def write_html(state, now):
     """필터·검색이 되는 한 장짜리 리포트. 외부 파일 없이 텔레그램에서 바로 열린다."""
     data = [{"s": label(r, now), "p": r["score"], "c": r["company"], "t": r["title"], "u": r["url"],
              "l": r["location"], "e": r["experience"], "m": r["salary"], "d": r["deadline"],
-             "dd": dday(r, now), "w": r["why"]} for r in ordered(state)]
+             "dd": dday(r, now), "w": r["why"], "f": r["first_seen"]} for r in ordered(state)]
     page = TEMPLATE.read_text("utf-8").replace("__UPDATED__", f"{now:%Y.%m.%d %H:%M}")
     HTML.write_text(page.replace("__DATA__", json.dumps(data, ensure_ascii=False).replace("</", "<\\/")), "utf-8")
 
 
 def line(r):
     e = html.escape
-    return f'[{r["score"]}] {e(r["company"])} | <a href="{e(r["url"])}">{e(r["title"][:40])}</a> | ~{e(r["deadline"])}'
+    return f'[{r["score"]}] {e(r["company"][:20])} | <a href="{e(r["url"])}">{e(r["title"][:40])}</a> | ~{e(r["deadline"])}'
 
 
 def message(new, soon, now):
@@ -270,9 +270,9 @@ def message(new, soon, now):
              f'<a href="{REPORT_URL}">📊 전체 리포트 열기</a>']
     if not new and not soon:
         lines.append("오늘 신규 없음")
-    for title, items in (("신규 상위 10", new), ("마감 D-3", soon)):
+    for title, items in (("신규 상위 20", new), ("마감 D-3", soon)):
         if items:
-            lines += ["", f"<b>{title}</b>"] + [line(r) for r in sorted(items, key=lambda r: -r["score"])[:10]]
+            lines += ["", f"<b>{title}</b>"] + [line(r) for r in sorted(items, key=lambda r: -r["score"])[:20]]
     return "\n".join(lines)
 
 
@@ -323,9 +323,10 @@ def send(text, attach=True):
         "chat_id": chat, "text": text, "parse_mode": "HTML", "disable_web_page_preview": True}).raise_for_status()
     if not attach:
         return
-    with XLSX.open("rb") as f:  # HTML은 파일 대신 고정 주소 링크로 (파일은 매일 열람 기록이 초기화됨)
-        requests.post(f"{base}/sendDocument", timeout=60, data={"chat_id": chat},
-                      files={"document": (XLSX.name, f)}).raise_for_status()
+    for path in (XLSX, HTML):  # 파일은 매일 열람 기록이 초기화되므로 메시지 속 고정 주소 링크도 그대로 둔다
+        with path.open("rb") as f:
+            requests.post(f"{base}/sendDocument", timeout=60, data={"chat_id": chat},
+                          files={"document": (path.name, f)}).raise_for_status()
 
 
 def main():
