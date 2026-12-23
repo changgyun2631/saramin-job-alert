@@ -3,8 +3,8 @@
 ## 2026-12-23 14:00 | Claude | 텔레그램에 HTML 첨부 + 목록 20건 확대
 - **변경 파일**: `alert.py`(send·message·line·write_html), `template.html`(카드 meta), `test_alert.py`, `README.md`
 - **핵심 변경**: `send()`가 `jobs.xlsx`→`jobs.html` 순으로 sendDocument(attach=False면 없음). 신규·마감 목록 각 최대 20건(`신규 상위 20`). `line()`에서 회사명을 20자로 잘라(escape 전) 40줄이 꽉 차도 4096자 이내(테스트 최악 3383자). HTML 카드에 `발견 YYYY-MM-DD` 추가(엑셀 발견일과 일치). 메일 첨부는 xlsx만 그대로.
-- **검증**: `PYTHONUTF8=1 python test_alert.py` OK. 현재 jobs.json으로 임시 폴더에 만든 jobs.html을 브라우저로 열어 카드 287개 모두 `발견` 날짜 표시, 콘솔 오류 없음. 실제 텔레그램 전송·`python alert.py` 실행은 미검증.
-- **다음 할 일**: 다음 자동 실행(평일 08시)에서 텔레그램에 파일 2개와 20건 목록이 오는지 사용자 확인.
+- **검증**: `PYTHONUTF8=1 python test_alert.py` OK. 현재 jobs.json으로 임시 폴더에 만든 jobs.html을 브라우저로 열어 카드 287개 모두 `발견` 날짜 표시, 콘솔 오류 없음. main 반영(d23bb29) 후 수동 실행(run 51249466414) 성공 = 텔레그램 API가 메시지·xlsx·html 전송을 모두 수락(이번 신규 5건·마감임박 0건). 20건이 꽉 찬 실제 메시지, 휴대폰 화면 표시, 메일 도착은 미검증.
+- **다음 할 일**: 텔레그램에 파일 2개가 왔는지, 휴대폰에서 HTML이 열리는지 사용자 확인.
 
 ## 2026-12-18 18:30 | Claude | 메일 발송 복구 (Gmail 앱 비밀번호 거부 = 진짜 원인)
 - **변경 파일**: `alert.py`(send_mail: PLAIN만 시도, 535는 재시도 없이 바로 올림), `test_alert.py`
